@@ -1,0 +1,75 @@
+{
+  "features": [
+    "t_mean",
+    "t_min",
+    "t_max",
+    "t_range",
+    "rh_mean",
+    "precip",
+    "pressure",
+    "wind_mean",
+    "wind_min",
+    "wind_u",
+    "wind_v",
+    "radiation",
+    "blh_mean",
+    "blh_min",
+    "hdd",
+    "precip_prev",
+    "wind_mean_prev",
+    "t_mean_change",
+    "hdd_3d",
+    "doy_sin",
+    "doy_cos",
+    "dow",
+    "weekend",
+    "station_id",
+    "station_type_id",
+    "station_area_id",
+    "y_lag1",
+    "y_lag2",
+    "y_roll7"
+  ],
+  "codes": {
+    "station": {
+      "HU0002R": 0,
+      "HU0022A": 1,
+      "HU0023A": 2,
+      "HU0024A": 3,
+      "HU0025A": 4,
+      "HU0026A": 5,
+      "HU0027A": 6,
+      "HU0028A": 7,
+      "HU0029A": 8,
+      "HU0030A": 9,
+      "HU0031A": 10,
+      "HU0032A": 11,
+      "HU0033A": 12,
+      "HU0034A": 13,
+      "HU0035A": 14,
+      "HU0036A": 15,
+      "HU0037A": 16,
+      "HU0038A": 17,
+      "HU0039A": 18,
+      "HU0040A": 19,
+      "HU0041A": 20,
+      "HU0042A": 21,
+      "HU0045A": 22,
+      "HU0057A": 23
+    },
+    "station_type": {
+      "background": 0,
+      "industrial": 1,
+      "traffic": 2
+    },
+    "station_area": {
+      "rural": 0,
+      "suburban": 1,
+      "urban": 2
+    }
+  },
+  "band_80": {
+    "q10": 0.7218655530883439,
+    "q90": 1.2048448829552147
+  }
+}

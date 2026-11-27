@@ -1,0 +1,330 @@
+{
+ "method": {
+  "rr": {
+   "central": 1.08,
+   "low": 1.06,
+   "high": 1.09
+  },
+  "cutoff": 5.0,
+  "outcome": "all-cause deaths, age 30+ (Eurostat demo_r_magec3)"
+ },
+ "yearly": {
+  "2018": {
+   "deaths": 129951.0,
+   "attr": 11877.5,
+   "low": 9099.8,
+   "high": 13222.9,
+   "attr_eu2030": 4905.6,
+   "pop_weighted_pm25": 17.4
+  },
+  "2019": {
+   "deaths": 128673.0,
+   "attr": 8905.0,
+   "low": 6802.2,
+   "high": 9928.1,
+   "attr_eu2030": 4857.3,
+   "pop_weighted_pm25": 14.3
+  },
+  "2020": {
+   "deaths": 140124.0,
+   "attr": 8848.2,
+   "low": 6753.1,
+   "high": 9868.8,
+   "attr_eu2030": 5270.9,
+   "pop_weighted_pm25": 13.5
+  },
+  "2021": {
+   "deaths": 154692.0,
+   "attr": 11007.8,
+   "low": 8411.1,
+   "high": 12270.6,
+   "attr_eu2030": 5816.6,
+   "pop_weighted_pm25": 14.6
+  },
+  "2022": {
+   "deaths": 135447.0,
+   "attr": 8218.0,
+   "low": 6270.7,
+   "high": 9166.9,
+   "attr_eu2030": 5043.6,
+   "pop_weighted_pm25": 13.2
+  },
+  "2023": {
+   "deaths": 127353.0,
+   "attr": 6858.4,
+   "low": 5228.0,
+   "high": 7654.2,
+   "attr_eu2030": 4744.4,
+   "pop_weighted_pm25": 12.2
+  },
+  "2024": {
+   "deaths": 126557.0,
+   "attr": 6909.9,
+   "low": 5268.7,
+   "high": 7710.6,
+   "attr_eu2030": 4759.2,
+   "pop_weighted_pm25": 12.2
+  }
+ },
+ "latest_year": 2024,
+ "counties": [
+  {
+   "nuts": "HU110",
+   "county": "Budapest",
+   "pm25": 10.1,
+   "method": "PM2.5 measured",
+   "deaths": 20436,
+   "pop30": 1189168,
+   "attr_central": 790.2,
+   "attr_low": 601.1,
+   "attr_high": 882.8,
+   "attr_eu2030": 771.4
+  },
+  {
+   "nuts": "HU120",
+   "county": "Pest",
+   "pm25": 11.9,
+   "method": "PM10 x 0.69",
+   "deaths": 15008,
+   "pop30": 898785,
+   "attr_central": 777.1,
+   "attr_low": 592.2,
+   "attr_high": 867.5,
+   "attr_eu2030": 566.5
+  },
+  {
+   "nuts": "HU311",
+   "county": "Borsod-Abaúj-Zemplén",
+   "pm25": 15.8,
+   "method": "PM2.5 measured",
+   "deaths": 8711,
+   "pop30": 410434,
+   "attr_central": 694.5,
+   "attr_low": 531.1,
+   "attr_high": 773.8,
+   "attr_eu2030": 328.8
+  },
+  {
+   "nuts": "HU321",
+   "county": "Hajdú-Bihar",
+   "pm25": 15.1,
+   "method": "PM10 x 0.69",
+   "deaths": 6663,
+   "pop30": 346795,
+   "attr_central": 499.5,
+   "attr_low": 381.7,
+   "attr_high": 556.7,
+   "attr_eu2030": 251.5
+  },
+  {
+   "nuts": "HU331",
+   "county": "Bács-Kiskun",
+   "pm25": 12.8,
+   "method": "PM10 x 0.69",
+   "deaths": 6964,
+   "pop30": 342974,
+   "attr_central": 404.8,
+   "attr_low": 308.7,
+   "attr_high": 451.7,
+   "attr_eu2030": 262.9
+  },
+  {
+   "nuts": "HU323",
+   "county": "Szabolcs-Szatmár-Bereg",
+   "pm25": 12.5,
+   "method": "national background mean",
+   "deaths": 6679,
+   "pop30": 344860,
+   "attr_central": 374.2,
+   "attr_low": 285.3,
+   "attr_high": 417.6,
+   "attr_eu2030": 252.1
+  },
+  {
+   "nuts": "HU221",
+   "county": "Győr-Moson-Sopron",
+   "pm25": 12.4,
+   "method": "PM10 x 0.69",
+   "deaths": 5549,
+   "pop30": 327622,
+   "attr_central": 309.0,
+   "attr_low": 235.6,
+   "attr_high": 344.9,
+   "attr_eu2030": 209.5
+  },
+  {
+   "nuts": "HU322",
+   "county": "Jász-Nagykun-Szolnok",
+   "pm25": 12.5,
+   "method": "national background mean",
+   "deaths": 5492,
+   "pop30": 243631,
+   "attr_central": 307.7,
+   "attr_low": 234.6,
+   "attr_high": 343.4,
+   "attr_eu2030": 207.3
+  },
+  {
+   "nuts": "HU211",
+   "county": "Fejér",
+   "pm25": 12.5,
+   "method": "national background mean",
+   "deaths": 5257,
+   "pop30": 293650,
+   "attr_central": 294.6,
+   "attr_low": 224.6,
+   "attr_high": 328.7,
+   "attr_eu2030": 198.4
+  },
+  {
+   "nuts": "HU332",
+   "county": "Békés",
+   "pm25": 12.5,
+   "method": "national background mean",
+   "deaths": 5163,
+   "pop30": 222965,
+   "attr_central": 289.3,
+   "attr_low": 220.6,
+   "attr_high": 322.8,
+   "attr_eu2030": 194.9
+  },
+  {
+   "nuts": "HU333",
+   "county": "Csongrád",
+   "pm25": 12.0,
+   "method": "PM2.5 measured",
+   "deaths": 5375,
+   "pop30": 270987,
+   "attr_central": 280.6,
+   "attr_low": 213.8,
+   "attr_high": 313.2,
+   "attr_eu2030": 202.9
+  },
+  {
+   "nuts": "HU213",
+   "county": "Veszprém",
+   "pm25": 12.9,
+   "method": "PM2.5 measured",
+   "deaths": 4560,
+   "pop30": 239147,
+   "attr_central": 269.6,
+   "attr_low": 205.6,
+   "attr_high": 300.7,
+   "attr_eu2030": 172.1
+  },
+  {
+   "nuts": "HU212",
+   "county": "Komárom-Esztergom",
+   "pm25": 13.3,
+   "method": "PM2.5 measured",
+   "deaths": 4106,
+   "pop30": 209280,
+   "attr_central": 255.2,
+   "attr_low": 194.7,
+   "attr_high": 284.7,
+   "attr_eu2030": 155.0
+  },
+  {
+   "nuts": "HU232",
+   "county": "Somogy",
+   "pm25": 12.5,
+   "method": "national background mean",
+   "deaths": 4473,
+   "pop30": 209716,
+   "attr_central": 250.6,
+   "attr_low": 191.1,
+   "attr_high": 279.7,
+   "attr_eu2030": 168.9
+  },
+  {
+   "nuts": "HU231",
+   "county": "Baranya",
+   "pm25": 11.6,
+   "method": "PM2.5 measured",
+   "deaths": 5019,
+   "pop30": 246761,
+   "attr_central": 248.9,
+   "attr_low": 189.6,
+   "attr_high": 277.9,
+   "attr_eu2030": 189.5
+  },
+  {
+   "nuts": "HU223",
+   "county": "Zala",
+   "pm25": 12.5,
+   "method": "national background mean",
+   "deaths": 3822,
+   "pop30": 191940,
+   "attr_central": 214.2,
+   "attr_low": 163.3,
+   "attr_high": 239.0,
+   "attr_eu2030": 144.3
+  },
+  {
+   "nuts": "HU222",
+   "county": "Vas",
+   "pm25": 12.5,
+   "method": "national background mean",
+   "deaths": 3247,
+   "pop30": 177532,
+   "attr_central": 181.9,
+   "attr_low": 138.7,
+   "attr_high": 203.0,
+   "attr_eu2030": 122.6
+  },
+  {
+   "nuts": "HU233",
+   "county": "Tolna",
+   "pm25": 12.5,
+   "method": "national background mean",
+   "deaths": 3063,
+   "pop30": 147058,
+   "attr_central": 171.6,
+   "attr_low": 130.9,
+   "attr_high": 191.5,
+   "attr_eu2030": 115.6
+  },
+  {
+   "nuts": "HU313",
+   "county": "Nógrád",
+   "pm25": 12.5,
+   "method": "national background mean",
+   "deaths": 2811,
+   "pop30": 125534,
+   "attr_central": 157.5,
+   "attr_low": 120.1,
+   "attr_high": 175.8,
+   "attr_eu2030": 106.1
+  },
+  {
+   "nuts": "HU312",
+   "county": "Heves",
+   "pm25": 9.4,
+   "method": "PM2.5 measured",
+   "deaths": 4159,
+   "pop30": 197136,
+   "attr_central": 138.7,
+   "attr_low": 105.5,
+   "attr_high": 155.0,
+   "attr_eu2030": 138.7
+  }
+ ],
+ "crisis": {
+  "source": "Hungary placebo test",
+  "central": {
+   "winter_pm10_change": -1.7650759058608239,
+   "annual_pm25_change": -0.5963243230319403,
+   "deaths": -623.0455513926929
+  },
+  "low": {
+   "winter_pm10_change": -4.786652359625607,
+   "annual_pm25_change": -1.6171526779472387,
+   "deaths": -1696.2767817306392
+  },
+  "high": {
+   "winter_pm10_change": 1.6568243704604055,
+   "annual_pm25_change": 0.5597519448410204,
+   "deaths": 582.2383680875552
+  }
+ }
+}

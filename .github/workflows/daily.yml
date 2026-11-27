@@ -1,0 +1,48 @@
+name: Daily forecast
+
+# Every morning: download the latest measurements and weather forecasts, run the
+# trained models, and commit docs/data/live.json. GitHub Pages then serves the
+# updated dashboard. Can also be started by hand from the Actions tab.
+on:
+  schedule:
+    - cron: "17 5 * * *"   # 05:17 UTC = 06:17 in Budapest in winter
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-forecast
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run live forecast
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/live_forecast.py
+
+      - name: Commit updated forecast
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/live.json
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Daily forecast update ($(date -u +%Y-%m-%d))"
+            git push
+          fi

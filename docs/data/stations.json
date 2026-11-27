@@ -1,0 +1,474 @@
+{
+ "source": "EEA station metadata; names (c) OpenStreetMap contributors",
+ "stations": [
+  {
+   "station": "HU0002R",
+   "name": "Kecskemét, Méntelek",
+   "station_type": "background",
+   "station_area": "rural",
+   "lat": 46.9667,
+   "lon": 19.55,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2005-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0017A",
+   "name": "Gyöngyössolymos",
+   "station_type": "background",
+   "station_area": "rural",
+   "lat": 47.8667,
+   "lon": 19.9333,
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2020-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0022A",
+   "name": "Budapest, Gloriett-telep",
+   "station_type": "background",
+   "station_area": "suburban",
+   "lat": 47.4308,
+   "lon": 19.1842,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0023A",
+   "name": "Debrecen, Boldogfalvikert",
+   "station_type": "background",
+   "station_area": "urban",
+   "lat": 47.5133,
+   "lon": 21.6244,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0024A",
+   "name": "Győr, Belváros",
+   "station_type": "traffic",
+   "station_area": "urban",
+   "lat": 47.6853,
+   "lon": 17.6394,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0025A",
+   "name": "Győr, Adyváros",
+   "station_type": "background",
+   "station_area": "urban",
+   "lat": 47.6761,
+   "lon": 17.6497,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0026A",
+   "name": "Kazincbarcika, Újváros",
+   "station_type": "background",
+   "station_area": "urban",
+   "lat": 48.2472,
+   "lon": 20.6164,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0027A",
+   "name": "Miskolc, Tetemvár",
+   "station_type": "traffic",
+   "station_area": "urban",
+   "lat": 48.1069,
+   "lon": 20.79,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0028A",
+   "name": "Nyíregyháza, Hímes",
+   "station_type": "traffic",
+   "station_area": "urban",
+   "lat": 47.9611,
+   "lon": 21.7058,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0029A",
+   "name": "Pécs, Rókusdomb",
+   "station_type": "background",
+   "station_area": "suburban",
+   "lat": 46.0803,
+   "lon": 18.2111,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0030A",
+   "name": "Pécs, Siklósi városrész",
+   "station_type": "traffic",
+   "station_area": "urban",
+   "lat": 46.0711,
+   "lon": 18.2253,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0031A",
+   "name": "Tatabánya, Ságvári-lakótelep",
+   "station_type": "traffic",
+   "station_area": "urban",
+   "lat": 47.5572,
+   "lon": 18.4208,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0032A",
+   "name": "Százhalombatta, Dunafüred",
+   "station_type": "background",
+   "station_area": "suburban",
+   "lat": 47.3067,
+   "lon": 18.92,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0033A",
+   "name": "Dunaújváros, Óváros",
+   "station_type": "industrial",
+   "station_area": "urban",
+   "lat": 46.9761,
+   "lon": 18.9361,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0034A",
+   "name": "Veszprém, Petőfiváros",
+   "station_type": "background",
+   "station_area": "suburban",
+   "lat": 47.0911,
+   "lon": 17.9011,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0035A",
+   "name": "Sopron, Ágfalvi úti lakópark",
+   "station_type": "background",
+   "station_area": "urban",
+   "lat": 47.6919,
+   "lon": 16.575,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0036A",
+   "name": "Budapest, Széphalom",
+   "station_type": "background",
+   "station_area": "suburban",
+   "lat": 47.5619,
+   "lon": 18.96,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0037A",
+   "name": "Ajka, Belváros",
+   "station_type": "background",
+   "station_area": "suburban",
+   "lat": 47.1053,
+   "lon": 17.5567,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0038A",
+   "name": "Sajószentpéter, Kertváros",
+   "station_type": "background",
+   "station_area": "suburban",
+   "lat": 48.2181,
+   "lon": 20.7031,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0039A",
+   "name": "Esztergom, Csutimonostor",
+   "station_type": "background",
+   "station_area": "urban",
+   "lat": 47.79,
+   "lon": 18.7461,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0040A",
+   "name": "Sarród",
+   "station_type": "background",
+   "station_area": "rural",
+   "lat": 47.6719,
+   "lon": 16.8389,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0041A",
+   "name": "Budapest, Buda",
+   "station_type": "traffic",
+   "station_area": "urban",
+   "lat": 47.5081,
+   "lon": 19.0281,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0042A",
+   "name": "Budapest, Újpalota",
+   "station_type": "background",
+   "station_area": "urban",
+   "lat": 47.5419,
+   "lon": 19.1461,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0043A",
+   "name": "Szigetújfalu, Fő út",
+   "station_type": "industrial",
+   "station_area": "rural",
+   "lat": 47.2397,
+   "lon": 18.9272,
+   "pollutants": [
+    "PM10"
+   ],
+   "first": "2013-01-26",
+   "last": "2025-11-14"
+  },
+  {
+   "station": "HU0044A",
+   "name": "Hernádszurdok",
+   "station_type": "background",
+   "station_area": "rural",
+   "lat": 48.4739,
+   "lon": 21.2117,
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0045A",
+   "name": "Budapest, Magdolnanegyed",
+   "station_type": "traffic",
+   "station_area": "urban",
+   "lat": 47.4919,
+   "lon": 19.0878,
+   "pollutants": [
+    "NO2",
+    "PM10"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0047A",
+   "name": "Tab, Virág utcai lakótelep",
+   "station_type": "traffic",
+   "station_area": "urban",
+   "lat": 46.7328,
+   "lon": 18.0325,
+   "pollutants": [
+    "PM10"
+   ],
+   "first": "2019-01-31",
+   "last": "2025-11-14"
+  },
+  {
+   "station": "HU0049A",
+   "name": "Halmajugra",
+   "station_type": "industrial",
+   "station_area": "rural",
+   "lat": 47.765,
+   "lon": 20.0481,
+   "pollutants": [
+    "PM10"
+   ],
+   "first": "2019-02-06",
+   "last": "2025-11-13"
+  },
+  {
+   "station": "HU0053A",
+   "name": "Tapolca, Keleti városrész",
+   "station_type": "background",
+   "station_area": "urban",
+   "lat": 46.8853,
+   "lon": 17.4511,
+   "pollutants": [
+    "PM10"
+   ],
+   "first": "2019-02-01",
+   "last": "2025-11-14"
+  },
+  {
+   "station": "HU0054A",
+   "name": "Hajdúböszörmény, Északi-Lucernás",
+   "station_type": "background",
+   "station_area": "suburban",
+   "lat": 47.6773,
+   "lon": 21.4912,
+   "pollutants": [
+    "PM10"
+   ],
+   "first": "2019-02-13",
+   "last": "2025-11-11"
+  },
+  {
+   "station": "HU0055A",
+   "name": "Kistelek, Petőfi Sándor utca",
+   "station_type": "traffic",
+   "station_area": "suburban",
+   "lat": 46.4639,
+   "lon": 19.9854,
+   "pollutants": [
+    "PM10"
+   ],
+   "first": "2019-02-13",
+   "last": "2025-11-14"
+  },
+  {
+   "station": "HU0056A",
+   "name": "Budapest, Angyalföld",
+   "station_type": "background",
+   "station_area": "urban",
+   "lat": 47.5228,
+   "lon": 19.0697,
+   "pollutants": [
+    "PM2.5"
+   ],
+   "first": "2013-02-21",
+   "last": "2026-11-26"
+  },
+  {
+   "station": "HU0057A",
+   "name": "Szeged, Északi városrész",
+   "station_type": "background",
+   "station_area": "urban",
+   "lat": 46.2666,
+   "lon": 20.1531,
+   "pollutants": [
+    "NO2",
+    "PM10",
+    "PM2.5"
+   ],
+   "first": "2013-01-01",
+   "last": "2026-11-26"
+  }
+ ]
+}

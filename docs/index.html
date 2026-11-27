@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hungary Air Quality</title>
+  <meta name="description" content="Live PM10, PM2.5 and NO2 for Hungarian monitoring stations, 3-day forecasts explained with SHAP, and a weather-adjusted study of the 2022 energy-crisis winter.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header class="page-header">
+  <div class="wrap">
+    <h1>Hungary Air Quality</h1>
+    <p class="lede">Measured and forecast PM10, PM2.5 and NO<sub>2</sub> at Hungary's official monitoring stations, and a weather-adjusted look at whether the 2022 energy-crisis winter made the air worse.</p>
+    <p class="meta" id="updated">Loading data…</p>
+  </div>
+</header>
+
+<nav class="toc wrap" aria-label="Sections">
+  <a href="#now">Now &amp; next 3 days</a>
+  <a href="#limits">2030 EU limits</a>
+  <a href="#crisis">Energy-crisis study</a>
+  <a href="#health">Health cost</a>
+  <a href="#skill">Forecast quality</a>
+  <a href="#methods">Methods &amp; data</a>
+</nav>
+
+<main class="wrap">
+
+  <section id="now">
+    <div class="section-head">
+      <h2>Now and the next three days</h2>
+      <div class="filters" role="group" aria-label="Pollutant">
+        <button type="button" class="pill" data-pollutant="PM10" aria-pressed="true">PM10</button>
+        <button type="button" class="pill" data-pollutant="PM2.5" aria-pressed="false">PM2.5</button>
+        <button type="button" class="pill" data-pollutant="NO2" aria-pressed="false">NO<sub>2</sub></button>
+      </div>
+    </div>
+    <div class="tiles" id="tiles"></div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Stations: latest daily mean</h3>
+        <div id="map" role="region" aria-label="Map of monitoring stations"></div>
+        <div class="legend" id="map-legend"></div>
+      </div>
+      <div class="card" id="station-card">
+        <h3 id="station-title">Station</h3>
+        <p class="sub" id="station-sub"></p>
+        <div class="chart-box"><canvas id="station-chart" aria-label="Recent values and forecast"></canvas></div>
+        <div class="legend" id="station-legend"></div>
+        <h4>Why tomorrow's forecast? <span class="hint">(SHAP explanation)</span></h4>
+        <p class="sub" id="drivers-sub"></p>
+        <div class="chart-box short"><canvas id="drivers-chart" aria-label="Forecast drivers"></canvas></div>
+        <details class="table-view"><summary>Show data table</summary><div id="station-table"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="limits">
+    <h2>How far are we from the 2030 EU limits?</h2>
+    <p class="intro">From 2030 the EU's annual limits drop sharply (Directive (EU) 2024/2881; member states must adopt them into national law by 11 December 2026). Each dot is one station's annual mean for the latest complete year.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3 id="limits-title">Annual mean by station</h3>
+        <div class="chart-box tall"><canvas id="limits-chart" aria-label="Annual mean by station versus limits"></canvas></div>
+        <div class="legend" id="limits-legend"></div>
+        <details class="table-view"><summary>Show data table</summary><div id="limits-table"></div></details>
+      </div>
+      <div class="card">
+        <h3 id="trend-title">National trend: measured vs weather-normalised</h3>
+        <p class="sub">The weather-normalised line shows what each year would have looked like with average weather, so it isolates changes in emissions.</p>
+        <div class="chart-box"><canvas id="trend-chart" aria-label="National yearly trend"></canvas></div>
+        <div class="legend" id="trend-legend"></div>
+        <details class="table-view"><summary>Show data table</summary><div id="trend-table"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="crisis">
+    <h2>Did the 2022 energy crisis make winter air worse?</h2>
+    <p class="intro">In summer 2022 Hungary limited its subsidised gas price to average consumption, loosened logging rules and encouraged heating with wood. Wood smoke is a major source of winter particulate pollution. A model trained only on earlier winters predicts each winter from its actual weather; the gap between measured and predicted PM10 is the change the weather cannot explain. Earlier, ordinary winters show how big that gap is by chance.</p>
+    <div class="callout" id="crisis-verdict">Loading results…</div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Hungary: unexplained change in winter PM10</h3>
+        <p class="sub">Measured vs weather-based expectation, October–March, all stations.</p>
+        <div class="chart-box"><canvas id="excess-chart" aria-label="Weather-adjusted excess per winter"></canvas></div>
+        <div class="legend" id="excess-legend"></div>
+        <details class="table-view"><summary>Show data table</summary><div id="excess-table"></div></details>
+      </div>
+      <div class="card">
+        <h3>Hungary compared with Austria, Czechia and Slovakia</h3>
+        <p class="sub">Difference-in-differences: Hungary's unexplained change minus the neighbours' average (background stations).</p>
+        <div class="chart-box"><canvas id="did-chart" aria-label="Difference-in-differences"></canvas></div>
+        <div class="legend" id="did-legend"></div>
+        <details class="table-view"><summary>Show data table</summary><div id="did-table"></div></details>
+      </div>
+      <div class="card">
+        <h3>Checks</h3>
+        <div id="checks"></div>
+      </div>
+      <div class="card">
+        <h3>Method check: the 2020 COVID lockdown</h3>
+        <p class="sub">The same approach should detect a known event: NO<sub>2</sub> between 16 March and 31 May, measured vs expected.</p>
+        <div class="chart-box short"><canvas id="covid-chart" aria-label="COVID lockdown NO2 check"></canvas></div>
+        <div class="legend" id="covid-legend"></div>
+        <details class="table-view"><summary>Show data table</summary><div id="covid-table"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="health">
+    <h2>What does it cost in health?</h2>
+    <p class="intro">Deaths at age 30+ attributable to long-term PM2.5 exposure above the WHO guideline (5 µg/m³), using the method of the European Environment Agency: risk rises 8 % per 10 µg/m³ (95 % range 6–9 %). Exposure comes from background stations in each county.</p>
+    <div class="tiles" id="health-tiles"></div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Attributable deaths per year</h3>
+        <p class="sub">Central estimate. The 95 % range is in the table. 2020–2021 include COVID-19 deaths in the baseline, which inflates the estimate.</p>
+        <div class="chart-box"><canvas id="health-chart" aria-label="Attributable deaths per year"></canvas></div>
+        <div class="legend" id="health-legend"></div>
+        <details class="table-view"><summary>Show data table</summary><div id="health-table"></div></details>
+      </div>
+      <div class="card">
+        <h3 id="county-title">By county</h3>
+        <div id="county-table" class="scroll-table"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skill">
+    <h2>How good are the forecasts?</h2>
+    <p class="intro">Every year from 2019 on was forecast by a model trained only on earlier years, and compared with two simple baselines: <em>persistence</em> (tomorrow equals today) and <em>climatology</em> (the station's usual level for that time of year).</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Next-day forecast error (mean absolute error, µg/m³)</h3>
+        <div id="skill-table"></div>
+      </div>
+      <div class="card">
+        <h3 id="shap-title">What the model relies on most</h3>
+        <p class="sub">Mean absolute SHAP value: average influence of each input on the forecast.</p>
+        <div class="chart-box tall"><canvas id="shap-chart" aria-label="Global feature importance"></canvas></div>
+        <details class="table-view"><summary>Show data table</summary><div id="shap-table"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="methods">
+    <h2>Methods and data</h2>
+    <div class="prose">
+      <p><strong>Measurements.</strong> Hungary's national air-quality network via the <a href="https://eeadmz1-downloads-webapp.azurewebsites.net/">EEA Air Quality Download Service</a>: verified daily data 2013–2025 and unverified up-to-date data for the current year. Neighbouring countries from the <a href="https://zenodo.org/records/17085064">EEA in-situ station data product on Zenodo</a> (2015–2023), checked against the verified Hungarian data (correlation 0.98–1.00).</p>
+      <p><strong>Weather.</strong> ERA5 reanalysis and weather forecasts from <a href="https://open-meteo.com/">Open-Meteo</a>, per station grid cell: temperature, humidity, rain, pressure, wind, sunshine and mixing-layer height.</p>
+      <p><strong>Forecaster.</strong> One LightGBM model per pollutant for all stations, predicting the next day from weather, calendar, station and the last days' measurements. The forecast for the day after is made recursively. Bands show the 10–90 % range of past out-of-sample errors.</p>
+      <p><strong>Explanations.</strong> SHAP values (TreeExplainer). Because the model predicts log(1 + concentration), each driver is shown as a percentage push up or down. SHAP explains the model, not causes in the real world.</p>
+      <p><strong>Energy-crisis study.</strong> Weather normalisation (Grange et al., 2018) with forward-chaining placebo winters, a difference-in-differences comparison with neighbouring countries, NO<sub>2</sub> as a negative control, and the 2020 lockdown as a method check.</p>
+      <p><strong>Thresholds.</strong> WHO 2021 air-quality guidelines; EU limits now and from 2030 (Directive (EU) 2024/2881); Hungarian smog-alert levels for PM10 (75 and 100 µg/m³ daily mean).</p>
+      <p class="sub">Code, data pipeline and lessons learned: see the project README on GitHub.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap page-footer">
+  Data: European Environment Agency (EEA) · Open-Meteo (ERA5, Copernicus Climate Change Service) · station names © OpenStreetMap contributors. Built for the AI in Practice course, BME MSc 2026.
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="app.js?v=6"></script>
+</body>
+</html>
