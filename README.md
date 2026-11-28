@@ -15,16 +15,29 @@ The project has two parts:
 
 ## Results
 
-_To be filled in after the final run (see `docs/data/crisis.json`, `health.json`, `forecast_eval.json`)._
+Final run on 28 November 2026 (numbers from `docs/data/*.json`).
 
 | Question | Result |
 | --- | --- |
-| Next-day PM10 forecast: improvement on persistence | … |
-| Did winter 2022/23 PM10 rise beyond weather and trend? | … |
-| Same, compared with Austria, Czechia and Slovakia (difference-in-differences) | … |
-| Method check: NO₂ during the spring 2020 COVID lockdown | … |
-| Deaths attributable to PM2.5 above the WHO guideline, 2024 | … |
+| Next-day forecast error vs persistence (tomorrow = today), 2019–2025 out of sample | PM10 **−32 %** (MAE 4.3 vs 6.4 µg/m³) · PM2.5 **−29 %** · NO₂ **−40 %** |
+| PM10 warnings (> 50 µg/m³): critical success index | model 0.45 vs persistence 0.33 |
+| Did winter 2022/23 PM10 rise beyond weather and trend? (Hungary alone) | **No.** Measured was 12 % *below* the weather-based expectation, 8 % below what earlier winters would suggest (z = −1.3) |
+| Same, compared with Austria, Czechia and Slovakia (difference-in-differences) | **+2.5 %** relative to the neighbours (z = +0.6): within normal year-to-year variation |
+| Did suburban/rural stations fare worse than urban ones in 2022/23? | Yes for PM10 (+10 %, z = +4.0), but also for traffic NO₂ (+7 %, z = +2.6) |
+| Wood-smoke-specific part (triple difference: PM10 contrast minus NO₂ contrast) | **+2.7 %** (z = +0.8): no wood-smoke-specific signal |
+| Method check: NO₂ during the spring 2020 COVID lockdown | **−21 %** vs expectation (traffic stations −25 %); same weeks 2017–2019: −6 % to +3 % |
+| Weather-normalised trend 2015 → 2025 | PM10 26.1 → 18.4 µg/m³ (−29 %) · NO₂ 22.4 → 15.4 µg/m³ (−31 %) |
+| Deaths attributable to PM2.5 above the WHO guideline, 2024 (age 30+) | **≈ 6,910** (95 % range 5,269–7,711); ≈ 2,150 avoidable if no county exceeded the 2030 EU limit |
+| The crisis-winter estimate in deaths | +239 (95 % range −470 to +998): indistinguishable from zero |
 | Stations above the 2030 EU annual limits (2025) | PM2.5: 14 of 15 · PM10: 9 of 24 · NO₂: 5 of 19 |
+
+**In short:** once weather is taken into account, there is no sign that the 2022 energy-crisis
+winter made Hungary's air worse, nationally or relative to its neighbours. Suburban and rural
+stations did lose ground on urban ones that winter, but NO₂ (which wood burning hardly affects)
+shifted the same way, so the shift points to cities getting cleaner (for example less traffic or
+gas burning) rather than to more wood smoke. The method passes its check: it finds the known 2020 lockdown
+drop in NO₂. The bigger health story is the steady background: about 7,000 deaths a year are
+attributable to PM2.5, and almost every PM2.5 station is above the 2030 EU limit.
 
 ## How it works
 
@@ -65,7 +78,9 @@ Daily (GitHub Actions): live_forecast.py ─► live.json ─► docs/ (GitHub P
   in the same direction as the crisis winter.
 - **Difference-in-differences** against Austria, Czechia and Slovakia (background stations).
 - **Negative control:** NO₂, which comes mostly from traffic, should not respond to wood burning.
-- **Dose-response:** a real effect should be larger at suburban and rural stations.
+- **Dose-response:** a real effect should be larger at suburban and rural stations. A **triple
+  difference** (rural−urban gap for PM10 minus the same gap for NO₂) separates wood smoke from
+  anything that shifts all pollutants at rural stations.
 - **Method check:** the same approach must detect the known NO₂ drop in the spring 2020 lockdown.
 - **Back-transformation:** predictions on the log scale are corrected with Duan's smearing
   estimator, so predicted means are not biased low.
@@ -110,6 +125,8 @@ python -m venv .venv
 
 Weather downloads are throttled to stay within Open-Meteo's free tier and cached per grid cell,
 so they can be stopped and resumed. The neighbouring countries need a second day's budget.
+The weather history ends on a fixed date (`HU_END` in `scripts/03_weather.py`) so the cache stays
+valid from one day to the next; the live forecast takes recent weather from the forecast API.
 
 ## Limitations
 
@@ -121,6 +138,9 @@ so they can be stopped and resumed. The neighbouring countries need a second day
 - The health estimate uses all-cause deaths (the EEA uses natural-cause deaths) and few PM2.5
   monitors; seven counties have no background monitor. 2020–2021 include COVID-19 deaths.
 - The live forecast uses unverified measurements and weather forecasts.
+- Only four placebo winters (2018/19–2021/22) estimate the chance variation, so the z-values
+  are rough guides, not exact p-values (with 3 degrees of freedom, |t| > 3.2 would be needed
+  for p < 0.05).
 
 ## Experiences and lessons learned
 
@@ -145,8 +165,19 @@ so they can be stopped and resumed. The neighbouring countries need a second day
   checked against the verified Hungarian data.
 - **Open-Meteo's free-tier limits** (10,000 call units per day) meant throttled, cached downloads
   and spreading the neighbours over a second day.
+- **A fake "−38 %" winter.** The first full run showed winter 2023/24 far cleaner than its weather
+  predicted, for PM10 *and* NO₂ alike, which pointed to the inputs, not the air. Two causes:
+  Open-Meteo's ERA5 archive has no mixing-layer height for January–June 2024 (the model then
+  learned from rows where it was missing), and the default archive endpoint silently mixes
+  ERA5 with other reanalyses. Fixed by requesting `models=era5` only, re-downloading everything,
+  and filling the gap with a model trained on the other weather variables (checked on a hidden
+  half-year: R² 0.85). Lesson: when two unrelated pollutants move together, suspect the data.
 - **Back-transformation bias:** averaging predictions from a log-scale model underestimated the
   means; fixed with Duan's smearing factor.
+- **A chart that disagreed with its own table.** The crisis chart showed winter 2018/19 at −2.5 %
+  while the table said +3.8 %. The chart used the mean of *daily* log ratios, which sits about
+  5 % below the ratio of the means (Jensen's inequality). The tests were unaffected (every winter
+  is shifted alike), but the labels were wrong; switched to log(mean measured / mean expected).
 - **Small things:** a helper script named `inspect.py` shadowed Python's built-in module; the
   Windows console could not print Hungarian characters; the browser kept an old `app.js`
   (fixed with versioned asset URLs); the dot-plot axis lost its station labels because the ticks

@@ -402,9 +402,12 @@ function renderCrisis() {
   const checks = [];
   const no2 = describe(c.hu_no2 && c.hu_no2.placebo_test);
   if (no2) {
+    const dir = no2.z < 0 ? "fell" : "rose";
     const note = Math.abs(no2.z) >= 2
-      ? `NO<sub>2</sub> comes mostly from traffic, not wood burning, yet it also moved beyond the usual range that winter, so something other than heating changed too (for example traffic). That is why the comparisons below matter.`
-      : `NO<sub>2</sub> comes mostly from traffic, not wood burning, and it stayed within the usual range, as expected.`;
+      ? `NO<sub>2</sub> comes mostly from traffic and gas burning, not wood, yet it ${dir} beyond the usual range that winter, so something other than wood heating changed too (for example traffic or gas use). That is why the comparisons below matter.`
+      : Math.abs(no2.z) >= 1.5
+        ? `NO<sub>2</sub> comes mostly from traffic and gas burning, not wood. It ${dir} to the edge of the usual range that winter, so something other than wood heating may have changed too (for example traffic or gas use). That is why the comparisons below matter.`
+        : `NO<sub>2</sub> comes mostly from traffic and gas burning, not wood, and it stayed within the usual range, as expected.`;
     checks.push(`<p class="check"><span class="tag">Negative control (NO<sub>2</sub>):</span> ${signed(no2.diff)} % vs expectation in 2022/23 (z = ${signed(no2.z)}). ${note}</p>`);
   }
   const wc = c.within_hu_contrast || {};

@@ -310,21 +310,21 @@
   }
  ],
  "crisis": {
-  "source": "Hungary placebo test",
+  "source": "difference-in-differences",
   "central": {
-   "winter_pm10_change": -1.7650759058608239,
-   "annual_pm25_change": -0.5963243230319403,
-   "deaths": -623.0455513926929
+   "winter_pm10_change": 0.6781509712870111,
+   "annual_pm25_change": 0.22911078074512362,
+   "deaths": 238.6178998280007
   },
   "low": {
-   "winter_pm10_change": -4.786652359625607,
-   "annual_pm25_change": -1.6171526779472387,
-   "deaths": -1696.2767817306392
+   "winter_pm10_change": -1.3320817248031958,
+   "annual_pm25_change": -0.45003885109353464,
+   "deaths": -469.94025519823964
   },
   "high": {
-   "winter_pm10_change": 1.6568243704604055,
-   "annual_pm25_change": 0.5597519448410204,
-   "deaths": 582.2383680875552
+   "winter_pm10_change": 2.843118241511192,
+   "annual_pm25_change": 0.9605369123443271,
+   "deaths": 997.5855157911026
   }
  }
 }

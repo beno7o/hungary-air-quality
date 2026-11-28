@@ -71,7 +71,7 @@ def seasonal_excess(df: pd.DataFrame, seasons: list[int], min_train_seasons: int
     df must contain one pollutant, heating-season rows only, with a 'season' column.
     For each season w in `seasons`: train on seasons < w, predict w.
     Returns one row per season (and per group) with observed and predicted means,
-    the excess in ug/m3 and in percent, and the mean log ratio (used for DiD).
+    the excess in ug/m3 and in percent, and log(observed / predicted) (used for DiD).
     """
     cols = _available(df, BASE_FEATURES)
     rows = []
@@ -82,17 +82,19 @@ def seasonal_excess(df: pd.DataFrame, seasons: list[int], min_train_seasons: int
             continue
         model = fit(train, cols)
         test["pred"] = model.predict(test)
-        test["log_ratio"] = np.log1p(test["value"]) - np.log1p(test["pred"])
         keys = ["season", *group_cols]
         g = test.groupby(keys)
         out = pd.DataFrame({
             "observed": g["value"].mean(),
             "predicted": g["pred"].mean(),
-            "log_ratio": g["log_ratio"].mean(),
             "station_days": g.size(),
             "stations": g["station"].nunique(),
             "train_seasons": train["season"].nunique(),
         }).reset_index()
+        # Log of the ratio of means, not the mean of daily log ratios: the predictions
+        # are mean-unbiased (smearing), so daily log ratios average about 5 % below
+        # zero (Jensen's inequality) and would not match the observed/predicted means.
+        out["log_ratio"] = np.log(out["observed"] / out["predicted"])
         rows.append(out)
     res = pd.concat(rows, ignore_index=True)
     res["excess"] = res["observed"] - res["predicted"]

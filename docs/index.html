@@ -153,9 +153,10 @@
       <p><strong>Weather.</strong> ERA5 reanalysis and weather forecasts from <a href="https://open-meteo.com/">Open-Meteo</a>, per station grid cell: temperature, humidity, rain, pressure, wind, sunshine and mixing-layer height.</p>
       <p><strong>Forecaster.</strong> One LightGBM model per pollutant for all stations, predicting the next day from weather, calendar, station and the last days' measurements. The forecast for the day after is made recursively. Bands show the 10–90 % range of past out-of-sample errors.</p>
       <p><strong>Explanations.</strong> SHAP values (TreeExplainer). Because the model predicts log(1 + concentration), each driver is shown as a percentage push up or down. SHAP explains the model, not causes in the real world.</p>
-      <p><strong>Energy-crisis study.</strong> Weather normalisation (Grange et al., 2018) with forward-chaining placebo winters, a difference-in-differences comparison with neighbouring countries, NO<sub>2</sub> as a negative control, and the 2020 lockdown as a method check.</p>
+      <p><strong>Energy-crisis study.</strong> Weather normalisation (Grange et al., 2018) with forward-chaining placebo winters, a difference-in-differences comparison with neighbouring countries, NO<sub>2</sub> as a negative control, a suburban/rural vs urban contrast and a triple difference, and the 2020 lockdown as a method check.</p>
+      <p><strong>Weather data note.</strong> Open-Meteo's ERA5 archive has no mixing-layer height for January–June 2024; those days are filled by a model trained on the other weather variables (R² = 0.85 on a hidden half-year).</p>
       <p><strong>Thresholds.</strong> WHO 2021 air-quality guidelines; EU limits now and from 2030 (Directive (EU) 2024/2881); Hungarian smog-alert levels for PM10 (75 and 100 µg/m³ daily mean).</p>
-      <p class="sub">Code, data pipeline and lessons learned: see the project README on GitHub.</p>
+      <p class="sub">Code, data pipeline and lessons learned: <a href="https://github.com/beno7o/hungary-air-quality">github.com/beno7o/hungary-air-quality</a>.</p>
     </div>
   </section>
 </main>
@@ -166,6 +167,6 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

@@ -4,88 +4,88 @@
       {
         "season": 2018.0,
         "observed": 30.872,
-        "predicted": 29.497,
-        "log_ratio": -0.02,
+        "predicted": 29.743,
         "station_days": 4385,
         "stations": 31,
         "train_seasons": 3,
-        "excess": 1.375,
-        "excess_pct": 4.661
+        "log_ratio": 0.037,
+        "excess": 1.129,
+        "excess_pct": 3.796
       },
       {
         "season": 2019.0,
         "observed": 26.919,
-        "predicted": 29.432,
-        "log_ratio": -0.14,
+        "predicted": 29.495,
         "station_days": 4638,
         "stations": 32,
         "train_seasons": 4,
-        "excess": -2.513,
-        "excess_pct": -8.538
+        "log_ratio": -0.091,
+        "excess": -2.577,
+        "excess_pct": -8.735
       },
       {
         "season": 2020.0,
         "observed": 25.95,
-        "predicted": 28.742,
-        "log_ratio": -0.144,
+        "predicted": 28.492,
         "station_days": 4405,
         "stations": 31,
         "train_seasons": 5,
-        "excess": -2.791,
-        "excess_pct": -9.711
+        "log_ratio": -0.093,
+        "excess": -2.542,
+        "excess_pct": -8.922
       },
       {
         "season": 2021.0,
         "observed": 26.743,
-        "predicted": 27.281,
-        "log_ratio": -0.047,
+        "predicted": 27.203,
         "station_days": 4628,
         "stations": 32,
         "train_seasons": 6,
-        "excess": -0.538,
-        "excess_pct": -1.973
+        "log_ratio": -0.017,
+        "excess": -0.46,
+        "excess_pct": -1.691
       },
       {
         "season": 2022.0,
         "observed": 24.224,
-        "predicted": 27.593,
-        "log_ratio": -0.154,
+        "predicted": 27.448,
         "station_days": 4332,
         "stations": 32,
         "train_seasons": 7,
-        "excess": -3.37,
-        "excess_pct": -12.212
+        "log_ratio": -0.125,
+        "excess": -3.224,
+        "excess_pct": -11.747
       },
       {
         "season": 2023.0,
         "observed": 21.359,
-        "predicted": 24.933,
-        "log_ratio": -0.189,
+        "predicted": 24.574,
         "station_days": 4245,
         "stations": 31,
         "train_seasons": 8,
-        "excess": -3.574,
-        "excess_pct": -14.334
+        "log_ratio": -0.14,
+        "excess": -3.215,
+        "excess_pct": -13.084
       },
       {
         "season": 2024.0,
         "observed": 26.306,
-        "predicted": 30.656,
-        "log_ratio": -0.192,
+        "predicted": 30.225,
         "station_days": 4301,
         "stations": 32,
         "train_seasons": 9,
-        "excess": -4.35,
-        "excess_pct": -14.189
+        "log_ratio": -0.139,
+        "excess": -3.918,
+        "excess_pct": -12.964
       }
     ],
     "placebo_test": {
-      "crisis": -0.15392114486791192,
-      "placebo_mean": -0.08781526336278839,
-      "placebo_sd": 0.06347823131089778,
-      "z": -1.0413945086364536,
+      "crisis": -0.12495853909976716,
+      "placebo_mean": -0.041164281378532265,
+      "placebo_sd": 0.06321738558883273,
+      "z": -1.3254938802157143,
       "n_placebo": 4,
-      "crisis_minus_placebo_pct": -6.396824940603862
+      "crisis_minus_placebo_pct": -8.037955856203405
     }
   },
   "hu_pm10_by_area": {
@@ -95,94 +95,94 @@
           "season": 2018.0,
           "area_group": "suburban/rural",
           "observed": 28.221,
-          "predicted": 27.599,
-          "log_ratio": -0.036,
+          "predicted": 27.738,
           "station_days": 1713,
           "stations": 14,
           "train_seasons": 3,
-          "excess": 0.622,
-          "excess_pct": 2.255
+          "log_ratio": 0.017,
+          "excess": 0.483,
+          "excess_pct": 1.741
         },
         {
           "season": 2019.0,
           "area_group": "suburban/rural",
           "observed": 24.676,
-          "predicted": 27.336,
-          "log_ratio": -0.144,
+          "predicted": 27.265,
           "station_days": 1922,
           "stations": 15,
           "train_seasons": 4,
-          "excess": -2.66,
-          "excess_pct": -9.73
+          "log_ratio": -0.1,
+          "excess": -2.589,
+          "excess_pct": -9.495
         },
         {
           "season": 2020.0,
           "area_group": "suburban/rural",
           "observed": 23.473,
-          "predicted": 26.131,
-          "log_ratio": -0.149,
+          "predicted": 25.828,
           "station_days": 1916,
           "stations": 14,
           "train_seasons": 5,
-          "excess": -2.658,
-          "excess_pct": -10.17
+          "log_ratio": -0.096,
+          "excess": -2.354,
+          "excess_pct": -9.116
         },
         {
           "season": 2021.0,
           "area_group": "suburban/rural",
           "observed": 24.38,
-          "predicted": 24.618,
-          "log_ratio": -0.035,
+          "predicted": 24.413,
           "station_days": 1944,
           "stations": 15,
           "train_seasons": 6,
-          "excess": -0.238,
-          "excess_pct": -0.966
+          "log_ratio": -0.001,
+          "excess": -0.033,
+          "excess_pct": -0.137
         },
         {
           "season": 2022.0,
           "area_group": "suburban/rural",
           "observed": 22.98,
-          "predicted": 24.834,
-          "log_ratio": -0.103,
+          "predicted": 24.695,
           "station_days": 1911,
           "stations": 15,
           "train_seasons": 7,
-          "excess": -1.854,
-          "excess_pct": -7.467
+          "log_ratio": -0.072,
+          "excess": -1.715,
+          "excess_pct": -6.945
         },
         {
           "season": 2023.0,
           "area_group": "suburban/rural",
           "observed": 20.278,
-          "predicted": 22.666,
-          "log_ratio": -0.148,
+          "predicted": 22.275,
           "station_days": 1866,
           "stations": 15,
           "train_seasons": 8,
-          "excess": -2.389,
-          "excess_pct": -10.538
+          "log_ratio": -0.094,
+          "excess": -1.998,
+          "excess_pct": -8.968
         },
         {
           "season": 2024.0,
           "area_group": "suburban/rural",
           "observed": 23.835,
-          "predicted": 27.867,
-          "log_ratio": -0.182,
+          "predicted": 27.666,
           "station_days": 1878,
           "stations": 15,
           "train_seasons": 9,
-          "excess": -4.032,
-          "excess_pct": -14.469
+          "log_ratio": -0.149,
+          "excess": -3.831,
+          "excess_pct": -13.847
         }
       ],
       "placebo_test": {
-        "crisis": -0.10291458393516237,
-        "placebo_mean": -0.09074051452741727,
-        "placebo_sd": 0.06397734581201618,
-        "z": -0.19028719077399694,
+        "crisis": -0.07198188817311126,
+        "placebo_mean": -0.04486493634642752,
+        "placebo_sd": 0.06147666665927897,
+        "z": -0.4410933985242488,
         "n_placebo": 4,
-        "crisis_minus_placebo_pct": -1.2100265227440676
+        "crisis_minus_placebo_pct": -2.675258819445614
       }
     },
     "urban": {
@@ -191,94 +191,94 @@
           "season": 2018.0,
           "area_group": "urban",
           "observed": 32.572,
-          "predicted": 30.715,
-          "log_ratio": -0.01,
+          "predicted": 31.029,
           "station_days": 2672,
           "stations": 17,
           "train_seasons": 3,
-          "excess": 1.857,
-          "excess_pct": 6.046
+          "log_ratio": 0.049,
+          "excess": 1.543,
+          "excess_pct": 4.974
         },
         {
           "season": 2019.0,
           "area_group": "urban",
           "observed": 28.506,
-          "predicted": 30.915,
-          "log_ratio": -0.138,
+          "predicted": 31.074,
           "station_days": 2716,
           "stations": 17,
           "train_seasons": 4,
-          "excess": -2.409,
-          "excess_pct": -7.792
+          "log_ratio": -0.086,
+          "excess": -2.568,
+          "excess_pct": -8.264
         },
         {
           "season": 2020.0,
           "area_group": "urban",
           "observed": 27.857,
-          "predicted": 30.751,
-          "log_ratio": -0.14,
+          "predicted": 30.544,
           "station_days": 2489,
           "stations": 17,
           "train_seasons": 5,
-          "excess": -2.894,
-          "excess_pct": -9.411
+          "log_ratio": -0.092,
+          "excess": -2.686,
+          "excess_pct": -8.795
         },
         {
           "season": 2021.0,
           "area_group": "urban",
           "observed": 28.455,
-          "predicted": 29.211,
-          "log_ratio": -0.056,
+          "predicted": 29.224,
           "station_days": 2684,
           "stations": 17,
           "train_seasons": 6,
-          "excess": -0.756,
-          "excess_pct": -2.587
+          "log_ratio": -0.027,
+          "excess": -0.769,
+          "excess_pct": -2.632
         },
         {
           "season": 2022.0,
           "area_group": "urban",
           "observed": 25.206,
-          "predicted": 29.772,
-          "log_ratio": -0.194,
+          "predicted": 29.621,
           "station_days": 2421,
           "stations": 17,
           "train_seasons": 7,
-          "excess": -4.566,
-          "excess_pct": -15.336
+          "log_ratio": -0.161,
+          "excess": -4.415,
+          "excess_pct": -14.906
         },
         {
           "season": 2023.0,
           "area_group": "urban",
           "observed": 22.207,
-          "predicted": 26.71,
-          "log_ratio": -0.221,
+          "predicted": 26.377,
           "station_days": 2379,
           "stations": 16,
           "train_seasons": 8,
-          "excess": -4.504,
-          "excess_pct": -16.861
+          "log_ratio": -0.172,
+          "excess": -4.17,
+          "excess_pct": -15.811
         },
         {
           "season": 2024.0,
           "area_group": "urban",
           "observed": 28.221,
-          "predicted": 32.818,
-          "log_ratio": -0.2,
+          "predicted": 32.207,
           "station_days": 2423,
           "stations": 17,
           "train_seasons": 9,
-          "excess": -4.596,
-          "excess_pct": -14.005
+          "log_ratio": -0.132,
+          "excess": -3.986,
+          "excess_pct": -12.376
         }
       ],
       "placebo_test": {
-        "crisis": -0.19418282927207728,
-        "placebo_mean": -0.0859773820786135,
-        "placebo_sd": 0.06382022798697853,
-        "z": -1.6954725892790812,
+        "crisis": -0.16141671612447564,
+        "placebo_mean": -0.03911126996284204,
+        "placebo_sd": 0.06548171446098011,
+        "z": -1.867780145471209,
         "n_placebo": 4,
-        "crisis_minus_placebo_pct": -10.255679969754528
+        "crisis_minus_placebo_pct": -11.512195538221004
       }
     }
   },
@@ -287,88 +287,88 @@
       {
         "season": 2018.0,
         "observed": 25.729,
-        "predicted": 24.595,
-        "log_ratio": 0.015,
+        "predicted": 24.663,
         "station_days": 3921,
         "stations": 24,
         "train_seasons": 3,
-        "excess": 1.134,
-        "excess_pct": 4.61
+        "log_ratio": 0.042,
+        "excess": 1.066,
+        "excess_pct": 4.322
       },
       {
         "season": 2019.0,
         "observed": 23.006,
-        "predicted": 24.722,
-        "log_ratio": -0.082,
+        "predicted": 24.818,
         "station_days": 4268,
         "stations": 24,
         "train_seasons": 4,
-        "excess": -1.715,
-        "excess_pct": -6.938
+        "log_ratio": -0.076,
+        "excess": -1.812,
+        "excess_pct": -7.301
       },
       {
         "season": 2020.0,
         "observed": 22.044,
-        "predicted": 24.63,
-        "log_ratio": -0.109,
+        "predicted": 24.606,
         "station_days": 4000,
         "stations": 23,
         "train_seasons": 5,
-        "excess": -2.585,
-        "excess_pct": -10.497
+        "log_ratio": -0.11,
+        "excess": -2.562,
+        "excess_pct": -10.412
       },
       {
         "season": 2021.0,
         "observed": 23.661,
-        "predicted": 24.718,
-        "log_ratio": -0.055,
+        "predicted": 24.826,
         "station_days": 3884,
         "stations": 24,
         "train_seasons": 6,
-        "excess": -1.057,
-        "excess_pct": -4.278
+        "log_ratio": -0.048,
+        "excess": -1.165,
+        "excess_pct": -4.693
       },
       {
         "season": 2022.0,
         "observed": 20.231,
-        "predicted": 24.177,
-        "log_ratio": -0.187,
+        "predicted": 24.145,
         "station_days": 3508,
         "stations": 24,
         "train_seasons": 7,
-        "excess": -3.946,
-        "excess_pct": -16.32
+        "log_ratio": -0.177,
+        "excess": -3.914,
+        "excess_pct": -16.21
       },
       {
         "season": 2023.0,
         "observed": 18.833,
-        "predicted": 22.937,
-        "log_ratio": -0.218,
+        "predicted": 22.856,
         "station_days": 3848,
         "stations": 24,
         "train_seasons": 8,
-        "excess": -4.104,
-        "excess_pct": -17.893
+        "log_ratio": -0.194,
+        "excess": -4.024,
+        "excess_pct": -17.604
       },
       {
         "season": 2024.0,
         "observed": 20.415,
-        "predicted": 24.715,
-        "log_ratio": -0.201,
+        "predicted": 24.348,
         "station_days": 3723,
         "stations": 24,
         "train_seasons": 9,
-        "excess": -4.3,
-        "excess_pct": -17.399
+        "log_ratio": -0.176,
+        "excess": -3.933,
+        "excess_pct": -16.154
       }
     ],
     "placebo_test": {
-      "crisis": -0.1873762823076092,
-      "placebo_mean": -0.057639737788963856,
-      "placebo_sd": 0.05328227258832858,
-      "z": -2.434891347841345,
+      "crisis": -0.17686080005505805,
+      "placebo_mean": -0.04787853752149645,
+      "placebo_sd": 0.06523470790146549,
+      "z": -1.9772030362791588,
       "n_placebo": 4,
-      "crisis_minus_placebo_pct": -12.167319954856282
+      "crisis_minus_placebo_pct": -12.101044354493151
     }
   },
   "within_hu_contrast": {
@@ -376,80 +376,80 @@
       "by_season": [
         {
           "season": 2018.0,
-          "log_ratio": -0.025
+          "log_ratio": -0.031
         },
         {
           "season": 2019.0,
-          "log_ratio": -0.006
+          "log_ratio": -0.014
         },
         {
           "season": 2020.0,
-          "log_ratio": -0.009
+          "log_ratio": -0.004
         },
         {
           "season": 2021.0,
-          "log_ratio": 0.021
+          "log_ratio": 0.025
         },
         {
           "season": 2022.0,
-          "log_ratio": 0.091
+          "log_ratio": 0.089
         },
         {
           "season": 2023.0,
-          "log_ratio": 0.073
+          "log_ratio": 0.078
         },
         {
           "season": 2024.0,
-          "log_ratio": 0.018
+          "log_ratio": -0.017
         }
       ],
       "placebo_test": {
-        "crisis": 0.09126824533691491,
-        "placebo_mean": -0.004763132448803772,
-        "placebo_sd": 0.019110552516415146,
-        "z": 5.025044550817244,
+        "crisis": 0.08943482795136438,
+        "placebo_mean": -0.005753666383585477,
+        "placebo_sd": 0.02366952825872951,
+        "z": 4.0215627998349985,
         "n_placebo": 4,
-        "crisis_minus_placebo_pct": 10.079360391790715
+        "crisis_minus_placebo_pct": 9.986615412740152
       }
     },
     "NO2": {
       "by_season": [
         {
           "season": 2018.0,
-          "log_ratio": 0.001
+          "log_ratio": 0.04
         },
         {
           "season": 2019.0,
-          "log_ratio": 0.116
+          "log_ratio": 0.097
         },
         {
           "season": 2020.0,
-          "log_ratio": 0.06
+          "log_ratio": 0.043
         },
         {
           "season": 2021.0,
-          "log_ratio": 0.085
+          "log_ratio": 0.058
         },
         {
           "season": 2022.0,
-          "log_ratio": 0.166
+          "log_ratio": 0.128
         },
         {
           "season": 2023.0,
-          "log_ratio": 0.108
+          "log_ratio": 0.093
         },
         {
           "season": 2024.0,
-          "log_ratio": 0.024
+          "log_ratio": 0.004
         }
       ],
       "placebo_test": {
-        "crisis": 0.166038832018373,
-        "placebo_mean": 0.06523272752081169,
-        "placebo_sd": 0.04878689035896905,
-        "z": 2.0662539414961705,
+        "crisis": 0.1283101798527188,
+        "placebo_mean": 0.059597067541359065,
+        "placebo_sd": 0.026452415481280307,
+        "z": 2.5976120161875667,
         "n_placebo": 4,
-        "crisis_minus_placebo_pct": 10.606216049228156
+        "crisis_minus_placebo_pct": 7.112887137859736
       }
     }
   },
@@ -457,205 +457,484 @@
     "by_season": [
       {
         "season": 2018.0,
-        "log_ratio": -0.026
+        "log_ratio": -0.071
       },
       {
         "season": 2019.0,
-        "log_ratio": -0.122
+        "log_ratio": -0.111
       },
       {
         "season": 2020.0,
-        "log_ratio": -0.069
+        "log_ratio": -0.047
       },
       {
         "season": 2021.0,
-        "log_ratio": -0.064
+        "log_ratio": -0.033
       },
       {
         "season": 2022.0,
-        "log_ratio": -0.075
+        "log_ratio": -0.039
       },
       {
         "season": 2023.0,
-        "log_ratio": -0.035
+        "log_ratio": -0.015
       },
       {
         "season": 2024.0,
-        "log_ratio": -0.006
+        "log_ratio": -0.021
       }
     ],
     "placebo_test": {
-      "crisis": -0.07500000000000001,
-      "placebo_mean": -0.07025,
-      "placebo_sd": 0.03948311875557283,
-      "z": -0.12030457951930576,
+      "crisis": -0.03900000000000001,
+      "placebo_mean": -0.0655,
+      "placebo_sd": 0.03415162270424838,
+      "z": 0.7759514161153888,
       "n_placebo": 4,
-      "crisis_minus_placebo_pct": -0.4738736590788162
+      "crisis_minus_placebo_pct": 2.6854247261682174
     }
+  },
+  "did": {
+    "by_country": [
+      {
+        "season": 2018.0,
+        "observed": 27.703,
+        "predicted": 28.281,
+        "station_days": 2919,
+        "stations": 19,
+        "train_seasons": 3,
+        "log_ratio": -0.021,
+        "excess": -0.578,
+        "excess_pct": -2.045,
+        "country": "HU"
+      },
+      {
+        "season": 2019.0,
+        "observed": 25.364,
+        "predicted": 27.524,
+        "station_days": 3109,
+        "stations": 20,
+        "train_seasons": 4,
+        "log_ratio": -0.082,
+        "excess": -2.16,
+        "excess_pct": -7.848,
+        "country": "HU"
+      },
+      {
+        "season": 2020.0,
+        "observed": 23.616,
+        "predicted": 26.747,
+        "station_days": 2983,
+        "stations": 19,
+        "train_seasons": 5,
+        "log_ratio": -0.125,
+        "excess": -3.131,
+        "excess_pct": -11.707,
+        "country": "HU"
+      },
+      {
+        "season": 2021.0,
+        "observed": 25.083,
+        "predicted": 25.219,
+        "station_days": 3125,
+        "stations": 20,
+        "train_seasons": 6,
+        "log_ratio": -0.005,
+        "excess": -0.136,
+        "excess_pct": -0.541,
+        "country": "HU"
+      },
+      {
+        "season": 2022.0,
+        "observed": 23.151,
+        "predicted": 25.433,
+        "station_days": 2796,
+        "stations": 20,
+        "train_seasons": 7,
+        "log_ratio": -0.094,
+        "excess": -2.282,
+        "excess_pct": -8.971,
+        "country": "HU"
+      },
+      {
+        "season": 2023.0,
+        "observed": 20.591,
+        "predicted": 22.972,
+        "station_days": 2974,
+        "stations": 20,
+        "train_seasons": 8,
+        "log_ratio": -0.109,
+        "excess": -2.38,
+        "excess_pct": -10.363,
+        "country": "HU"
+      },
+      {
+        "season": 2024.0,
+        "observed": 24.81,
+        "predicted": 28.154,
+        "station_days": 2991,
+        "stations": 20,
+        "train_seasons": 9,
+        "log_ratio": -0.126,
+        "excess": -3.344,
+        "excess_pct": -11.877,
+        "country": "HU"
+      },
+      {
+        "season": 2018.0,
+        "observed": 21.439,
+        "predicted": 20.487,
+        "station_days": 9374,
+        "stations": 52,
+        "train_seasons": 3,
+        "log_ratio": 0.045,
+        "excess": 0.952,
+        "excess_pct": 4.646,
+        "country": "AT"
+      },
+      {
+        "season": 2019.0,
+        "observed": 18.166,
+        "predicted": 20.539,
+        "station_days": 9693,
+        "stations": 53,
+        "train_seasons": 4,
+        "log_ratio": -0.123,
+        "excess": -2.373,
+        "excess_pct": -11.552,
+        "country": "AT"
+      },
+      {
+        "season": 2020.0,
+        "observed": 19.296,
+        "predicted": 22.187,
+        "station_days": 9725,
+        "stations": 55,
+        "train_seasons": 5,
+        "log_ratio": -0.14,
+        "excess": -2.892,
+        "excess_pct": -13.033,
+        "country": "AT"
+      },
+      {
+        "season": 2021.0,
+        "observed": 18.36,
+        "predicted": 18.445,
+        "station_days": 9524,
+        "stations": 53,
+        "train_seasons": 6,
+        "log_ratio": -0.005,
+        "excess": -0.085,
+        "excess_pct": -0.461,
+        "country": "AT"
+      },
+      {
+        "season": 2022.0,
+        "observed": 18.496,
+        "predicted": 20.458,
+        "station_days": 9386,
+        "stations": 52,
+        "train_seasons": 7,
+        "log_ratio": -0.101,
+        "excess": -1.962,
+        "excess_pct": -9.59,
+        "country": "AT"
+      },
+      {
+        "season": 2018.0,
+        "observed": 29.549,
+        "predicted": 29.801,
+        "station_days": 5998,
+        "stations": 37,
+        "train_seasons": 3,
+        "log_ratio": -0.008,
+        "excess": -0.252,
+        "excess_pct": -0.846,
+        "country": "CZ"
+      },
+      {
+        "season": 2019.0,
+        "observed": 22.418,
+        "predicted": 25.685,
+        "station_days": 6848,
+        "stations": 41,
+        "train_seasons": 4,
+        "log_ratio": -0.136,
+        "excess": -3.267,
+        "excess_pct": -12.719,
+        "country": "CZ"
+      },
+      {
+        "season": 2020.0,
+        "observed": 24.845,
+        "predicted": 30.066,
+        "station_days": 7023,
+        "stations": 41,
+        "train_seasons": 5,
+        "log_ratio": -0.191,
+        "excess": -5.221,
+        "excess_pct": -17.366,
+        "country": "CZ"
+      },
+      {
+        "season": 2021.0,
+        "observed": 23.275,
+        "predicted": 25.533,
+        "station_days": 6733,
+        "stations": 41,
+        "train_seasons": 6,
+        "log_ratio": -0.093,
+        "excess": -2.258,
+        "excess_pct": -8.845,
+        "country": "CZ"
+      },
+      {
+        "season": 2022.0,
+        "observed": 22.606,
+        "predicted": 26.643,
+        "station_days": 6063,
+        "stations": 40,
+        "train_seasons": 7,
+        "log_ratio": -0.164,
+        "excess": -4.037,
+        "excess_pct": -15.151,
+        "country": "CZ"
+      },
+      {
+        "season": 2020.0,
+        "observed": 26.576,
+        "predicted": 30.514,
+        "station_days": 1793,
+        "stations": 17,
+        "train_seasons": 3,
+        "log_ratio": -0.138,
+        "excess": -3.938,
+        "excess_pct": -12.905,
+        "country": "SK"
+      },
+      {
+        "season": 2021.0,
+        "observed": 25.222,
+        "predicted": 24.666,
+        "station_days": 4066,
+        "stations": 24,
+        "train_seasons": 4,
+        "log_ratio": 0.022,
+        "excess": 0.556,
+        "excess_pct": 2.253,
+        "country": "SK"
+      },
+      {
+        "season": 2022.0,
+        "observed": 23.117,
+        "predicted": 26.456,
+        "station_days": 4145,
+        "stations": 24,
+        "train_seasons": 5,
+        "log_ratio": -0.135,
+        "excess": -3.339,
+        "excess_pct": -12.622,
+        "country": "SK"
+      }
+    ],
+    "hu_minus_neighbours": [
+      {
+        "season": 2018.0,
+        "log_ratio": -0.039
+      },
+      {
+        "season": 2019.0,
+        "log_ratio": 0.048
+      },
+      {
+        "season": 2020.0,
+        "log_ratio": 0.032
+      },
+      {
+        "season": 2021.0,
+        "log_ratio": 0.02
+      },
+      {
+        "season": 2022.0,
+        "log_ratio": 0.039
+      }
+    ],
+    "placebo_test": {
+      "crisis": 0.03935296161465887,
+      "placebo_mean": 0.014946484060025463,
+      "placebo_sd": 0.03783406076094876,
+      "z": 0.6450927303004461,
+      "n_placebo": 4,
+      "crisis_minus_placebo_pct": 2.4706753544411653
+    },
+    "neighbours": [
+      "AT",
+      "CZ",
+      "SK"
+    ]
   },
   "covid_no2": [
     {
       "year": 2017,
       "stations": "all",
       "observed": 20.862,
-      "predicted": 20.483,
-      "excess_pct": 1.848
+      "predicted": 20.763,
+      "excess_pct": 0.473
     },
     {
       "year": 2017,
       "stations": "traffic",
       "observed": 33.881,
-      "predicted": 33.812,
-      "excess_pct": 0.204
+      "predicted": 34.319,
+      "excess_pct": -1.274
     },
     {
       "year": 2018,
       "stations": "all",
       "observed": 19.151,
-      "predicted": 20.062,
-      "excess_pct": -4.541
+      "predicted": 20.466,
+      "excess_pct": -6.428
     },
     {
       "year": 2018,
       "stations": "traffic",
       "observed": 32.444,
-      "predicted": 32.93,
-      "excess_pct": -1.475
+      "predicted": 33.698,
+      "excess_pct": -3.722
     },
     {
       "year": 2019,
       "stations": "all",
       "observed": 19.473,
-      "predicted": 18.798,
-      "excess_pct": 3.588
+      "predicted": 18.925,
+      "excess_pct": 2.895
     },
     {
       "year": 2019,
       "stations": "traffic",
       "observed": 31.061,
-      "predicted": 31.119,
-      "excess_pct": -0.189
+      "predicted": 31.618,
+      "excess_pct": -1.762
     },
     {
       "year": 2020,
       "stations": "all",
       "observed": 17.198,
-      "predicted": 21.667,
-      "excess_pct": -20.624
+      "predicted": 21.836,
+      "excess_pct": -21.239
     },
     {
       "year": 2020,
       "stations": "traffic",
       "observed": 25.548,
-      "predicted": 33.902,
-      "excess_pct": -24.642
+      "predicted": 34.245,
+      "excess_pct": -25.397
     },
     {
       "year": 2021,
       "stations": "all",
       "observed": 16.947,
-      "predicted": 19.072,
-      "excess_pct": -11.142
+      "predicted": 19.128,
+      "excess_pct": -11.402
     },
     {
       "year": 2021,
       "stations": "traffic",
       "observed": 25.826,
-      "predicted": 29.783,
-      "excess_pct": -13.288
+      "predicted": 29.932,
+      "excess_pct": -13.72
     }
   ],
   "trends": {
     "PM10": {
       "2015": {
         "value": 26.92,
-        "normalised": 25.78
+        "normalised": 26.08
       },
       "2016": {
         "value": 24.49,
-        "normalised": 24.46
+        "normalised": 24.56
       },
       "2017": {
         "value": 26.77,
-        "normalised": 25.35
+        "normalised": 25.02
       },
       "2018": {
         "value": 26.82,
-        "normalised": 25.32
+        "normalised": 24.95
       },
       "2019": {
         "value": 23.72,
-        "normalised": 23.77
+        "normalised": 23.53
       },
       "2020": {
         "value": 21.77,
-        "normalised": 22.28
+        "normalised": 22.06
       },
       "2021": {
         "value": 22.64,
-        "normalised": 22.51
+        "normalised": 22.23
       },
       "2022": {
         "value": 21.54,
-        "normalised": 21.61
+        "normalised": 21.58
       },
       "2023": {
         "value": 18.54,
-        "normalised": 19.87
+        "normalised": 19.88
       },
       "2024": {
         "value": 20.72,
-        "normalised": 19.07
+        "normalised": 19.36
       },
       "2025": {
         "value": 19.19,
-        "normalised": 18.11
+        "normalised": 18.44
       }
     },
     "NO2": {
       "2015": {
         "value": 22.63,
-        "normalised": 22.21
+        "normalised": 22.35
       },
       "2016": {
         "value": 21.47,
-        "normalised": 21.35
+        "normalised": 21.43
       },
       "2017": {
         "value": 22.83,
-        "normalised": 22.35
+        "normalised": 22.31
       },
       "2018": {
         "value": 21.66,
-        "normalised": 21.44
+        "normalised": 21.27
       },
       "2019": {
         "value": 20.95,
-        "normalised": 21.03
+        "normalised": 20.93
       },
       "2020": {
         "value": 18.93,
-        "normalised": 19.71
+        "normalised": 19.5
       },
       "2021": {
         "value": 20.01,
-        "normalised": 19.75
+        "normalised": 19.53
       },
       "2022": {
         "value": 19.61,
-        "normalised": 19.54
+        "normalised": 19.46
       },
       "2023": {
         "value": 16.88,
-        "normalised": 17.03
+        "normalised": 17.04
       },
       "2024": {
         "value": 16.12,
-        "normalised": 15.87
+        "normalised": 15.97
       },
       "2025": {
         "value": 15.78,
-        "normalised": 15.11
+        "normalised": 15.44
       }
     }
   }

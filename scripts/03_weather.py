@@ -23,7 +23,8 @@ PROCESSED = ROOT / "data" / "processed"
 CACHE = ROOT / "data" / "raw" / "weather"
 
 
-MAX_CELLS_PER_COUNTRY = 30  # keeps the neighbours within about one day's free API budget
+HU_END = "2026-11-21"  # last day of ERA5 history used for training
+MAX_CELLS_PER_COUNTRY = 22  # keeps the neighbours within one day's free API budget (~7,300 call units)
 
 
 def stations_for(group: str) -> pd.DataFrame:
@@ -43,9 +44,9 @@ def stations_for(group: str) -> pd.DataFrame:
 
 def periods_for(group: str) -> list[tuple[str, str]]:
     if group == "hu":
-        # The ERA5 archive lags real time by about five days.
-        end = (pd.Timestamp.now().normalize() - pd.Timedelta(days=6)).strftime("%Y-%m-%d")
-        return [("2015-01-01", end)]
+        # Fixed end date so the training data is reproducible and the per-cell cache
+        # stays valid (the live forecast gets recent weather from the forecast API).
+        return [("2015-01-01", HU_END)]
     # Heating seasons (October-March) 2015/16 ... 2023/24 for the cross-country comparison.
     return [(f"{y}-10-01", f"{y + 1}-03-31") for y in range(2015, 2023)] + [("2023-10-01", "2023-12-31")]
 
