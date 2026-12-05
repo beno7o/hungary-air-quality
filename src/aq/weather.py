@@ -56,12 +56,12 @@ def call_units(start: str, end: str, n_vars: int) -> float:
     return max(1.0, n_vars / 10) * max(1.0, days / 14)
 
 
-def _get(url: str, params: dict, retries: int = 8) -> dict:
+def _get(url: str, params: dict, retries: int = 8, timeout: int = 300) -> dict:
     for attempt in range(retries):
         try:
-            r = requests.get(url, params=params, timeout=300)
-        except requests.ConnectionError as e:
-            print(f"    connection error ({e}), retrying ...")
+            r = requests.get(url, params=params, timeout=timeout)
+        except (requests.ConnectionError, requests.Timeout) as e:
+            print(f"    connection error or timeout ({e}), retrying ...")
             time.sleep(30 * (attempt + 1))
             continue
         if r.status_code >= 500:  # temporary server problem

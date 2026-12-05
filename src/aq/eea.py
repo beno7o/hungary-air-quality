@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -34,6 +35,25 @@ STATION_META_URL = (
 )
 
 _SPO_RE = re.compile(r"SPO-([A-Z]{2}[0-9A-Z]+?)_(\d{5})_")
+
+
+def _request(method: str, url: str, attempts: int = 4, timeout: int = 120, **kwargs) -> requests.Response:
+    """HTTP request with retries. The EEA service sometimes hangs or returns 5xx for a
+    few minutes; without retries one slow answer failed the daily job."""
+    for attempt in range(attempts):
+        try:
+            r = requests.request(method, url, timeout=timeout, **kwargs)
+            if r.status_code < 500:
+                r.raise_for_status()
+                return r
+            error: Exception = requests.HTTPError(f"server error {r.status_code}")
+        except (requests.ConnectionError, requests.Timeout) as e:
+            error = e
+        if attempt < attempts - 1:
+            wait = 30 * 2 ** attempt
+            print(f"    EEA request failed ({error}); retrying in {wait} s ...", flush=True)
+            time.sleep(wait)
+    raise RuntimeError(f"EEA request failed {attempts} times: {url}") from error
 
 
 def _pollutant_uri(name: str) -> str:
@@ -65,8 +85,7 @@ def list_files(country: str, pollutant: str, dataset: str, agg: str) -> list[str
         "aggregationType": agg,
         "email": "",
     }
-    r = requests.post(f"{API}/ParquetFile/urls", json=body, timeout=300)
-    r.raise_for_status()
+    r = _request("POST", f"{API}/ParquetFile/urls", json=body)
     text = r.content.decode("utf-8-sig")
     return [line.strip() for line in text.splitlines() if line.startswith("http")]
 
@@ -91,8 +110,7 @@ def download(urls: list[str], dest: Path, overwrite: bool = False, workers: int 
         path = dest / url.rsplit("/", 1)[-1]
         if path.exists() and not overwrite:
             return path
-        r = requests.get(url, timeout=300)
-        r.raise_for_status()
+        r = _request("GET", url, timeout=300)
         tmp = path.with_suffix(".part")
         tmp.write_bytes(r.content)
         tmp.replace(path)

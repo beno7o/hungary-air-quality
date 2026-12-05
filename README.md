@@ -7,8 +7,8 @@ Homework #4 for **AI in Practice** (BME MSc, 2026): *Air quality in Hungarian ci
 The project has two parts:
 
 1. **A live dashboard** of PM10, PM2.5 and NO₂ at Hungary's official monitoring stations, with a
-   next-day forecaster (LightGBM) whose forecasts are explained with SHAP. It updates every
-   morning through GitHub Actions.
+   next-day forecaster (LightGBM) whose forecasts are explained with SHAP. It updates twice a
+   day through GitHub Actions.
 2. **A research question.** In summer 2022 Hungary limited its subsidised gas price to average
    consumption, loosened logging rules and encouraged heating with wood. *Did winter 2022/23 air
    get worse once the weather is taken into account?* And what does Hungary's PM2.5 cost in health?
@@ -49,7 +49,7 @@ Open-Meteo ERA5 ───► 03_weather.py ──────────► wea
                                                                 ├─► 05_crisis.py    ─► crisis.json
                                                                 ├─► 06_export.py    ─► annual.json
 Eurostat + GISCO ──► 07_health.py ───────────────────────────────┴─► health.json
-Daily (GitHub Actions): live_forecast.py ─► live.json ─► docs/ (GitHub Pages)
+Twice daily (GitHub Actions): live_forecast.py ─► live.json ─► docs/ (GitHub Pages)
 ```
 
 ### Forecaster (`scripts/04_forecast.py`)
@@ -178,9 +178,18 @@ valid from one day to the next; the live forecast takes recent weather from the 
   while the table said +3.8 %. The chart used the mean of *daily* log ratios, which sits about
   5 % below the ratio of the means (Jensen's inequality). The tests were unaffected (every winter
   is shifted alike), but the labels were wrong; switched to log(mean measured / mean expected).
+- **The daily job failed now and then.** Two of the first six scheduled runs failed after about
+  six minutes: one slow answer from the EEA or Open-Meteo server hit the 5-minute timeout, and
+  the EEA calls had no retry. Fixed with retries and backoff on every download, plus a second
+  daily run as a backup.
 - **Small things:** a helper script named `inspect.py` shadowed Python's built-in module; the
   Windows console could not print Hungarian characters; the browser kept an old `app.js`
   (fixed with versioned asset URLs); the dot-plot axis lost its station labels because the ticks
   fell on half-steps.
 
-_Add your own notes here: what you changed by hand, what you would do differently._
+### Personal reflection
+- I enjoyed building an application with AI around an environmental question, and seeing it end
+  up as a fully interactive site. Even though it is simple, it shows how easily an application
+  like this can be built today.
+- I liked how the project brought together the API integrations and other elements we learned
+  in class.

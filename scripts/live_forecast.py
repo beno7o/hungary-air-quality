@@ -70,7 +70,7 @@ def forecast_weather(stations: pd.DataFrame) -> pd.DataFrame:
     for lat, lon in cells:
         params = {"latitude": lat, "longitude": lon, "past_days": 10, "forecast_days": 4,
                   "hourly": ",".join(weather.HOURLY_VARS), "timezone": weather.TIMEZONE}
-        h = pd.DataFrame(weather._get(weather.FORECAST_URL, params)["hourly"])
+        h = pd.DataFrame(weather._get(weather.FORECAST_URL, params, retries=4, timeout=60)["hourly"])
         h["time"] = pd.to_datetime(h["time"])
         frames.append(weather.hourly_to_daily(h).assign(cell_lat=lat, cell_lon=lon))
     w = pd.concat(frames, ignore_index=True)
