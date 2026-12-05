@@ -188,6 +188,9 @@ valid from one day to the next; the live forecast takes recent weather from the 
   fell on half-steps.
 
 ### Personal reflection
+- **What I did by hand:** I set the goal at the start, mapped out the possible directions and
+  chose the one that interested me most. Most of my time went into this, and into working out
+  how to bring in the class material.
 - I enjoyed building an application with AI around an environmental question, and seeing it end
   up as a fully interactive site. Even though it is simple, it shows how easily an application
   like this can be built today.
