@@ -1,14 +1,10 @@
 {
- "generated_at": "2026-12-10T20:59+00:00",
- "today": "2026-12-10",
+ "generated_at": "2026-12-11T07:38+00:00",
+ "today": "2026-12-11",
  "stations": {
   "HU0002R": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 7.9
-     },
      {
       "date": "2026-10-27",
       "value": 11.2
@@ -184,52 +180,56 @@
      {
       "date": "2026-12-09",
       "value": 16.8
+     },
+     {
+      "date": "2026-12-10",
+      "value": 14.0
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 15.6,
-      "low": 10.3,
-      "high": 20.5
+      "date": "2026-12-11",
+      "value": 11.2,
+      "low": 7.4,
+      "high": 14.9
      },
      {
-      "date": "2026-12-11",
-      "value": 12.2,
-      "low": 8.0,
-      "high": 16.2,
+      "date": "2026-12-12",
+      "value": 9.8,
+      "low": 6.4,
+      "high": 13.0,
       "drivers": [
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -13.1
-       },
-       {
         "feature": "Yesterday's level",
-        "effect_pct": -8.5
+        "effect_pct": -21.6
        },
        {
-        "feature": "Rain yesterday",
-        "effect_pct": -5.7
+        "feature": "Wind from west/east",
+        "effect_pct": -14.2
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -5.1
+        "effect_pct": -11.0
        },
        {
-        "feature": "Station",
-        "effect_pct": -5.0
+        "feature": "Rain yesterday",
+        "effect_pct": -4.3
        },
        {
-        "feature": "Mean wind speed",
-        "effect_pct": -3.5
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -4.0
+       },
+       {
+        "feature": "Minimum temperature",
+        "effect_pct": 3.8
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 10.3,
-      "low": 6.7,
-      "high": 13.6
+      "date": "2026-12-13",
+      "value": 9.8,
+      "low": 6.4,
+      "high": 13.0
      }
     ]
    }
@@ -237,10 +237,6 @@
   "HU0017A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 4.3
-     },
      {
       "date": "2026-10-27",
       "value": 5.9
@@ -416,61 +412,61 @@
      {
       "date": "2026-12-09",
       "value": 3.6
+     },
+     {
+      "date": "2026-12-10",
+      "value": 5.2
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 6.3,
-      "low": 4.0,
-      "high": 8.5
+      "date": "2026-12-11",
+      "value": 5.7,
+      "low": 3.6,
+      "high": 7.7
      },
      {
-      "date": "2026-12-11",
-      "value": 5.9,
-      "low": 3.7,
-      "high": 7.9,
+      "date": "2026-12-12",
+      "value": 4.8,
+      "low": 3.0,
+      "high": 6.5,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": -38.2
+        "effect_pct": -38.1
        },
        {
         "feature": "Station",
-        "effect_pct": -21.9
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": -14.3
+        "effect_pct": -24.2
        },
        {
         "feature": "Wind from west/east",
-        "effect_pct": -9.3
+        "effect_pct": -18.6
        },
        {
-        "feature": "Minimum temperature",
-        "effect_pct": 3.5
+        "feature": "Last week's average",
+        "effect_pct": -14.9
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -3.3
+        "effect_pct": -5.1
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -3.8
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 4.7,
-      "low": 2.9,
-      "high": 6.3
+      "date": "2026-12-13",
+      "value": 5.0,
+      "low": 3.1,
+      "high": 6.8
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 3.4
-     },
      {
       "date": "2026-10-27",
       "value": 4.5
@@ -646,52 +642,56 @@
      {
       "date": "2026-12-09",
       "value": 3.3
+     },
+     {
+      "date": "2026-12-10",
+      "value": 4.4
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 5.7,
-      "low": 3.6,
-      "high": 7.9
+      "date": "2026-12-11",
+      "value": 4.8,
+      "low": 3.0,
+      "high": 6.7
      },
      {
-      "date": "2026-12-11",
-      "value": 5.0,
-      "low": 3.1,
-      "high": 6.9,
+      "date": "2026-12-12",
+      "value": 3.6,
+      "low": 2.2,
+      "high": 5.1,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": -25.0
-       },
-       {
-        "feature": "Station",
-        "effect_pct": -16.6
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": -10.5
+        "effect_pct": -30.6
        },
        {
         "feature": "Wind from west/east",
-        "effect_pct": -6.8
+        "effect_pct": -20.4
        },
        {
-        "feature": "Time of year",
-        "effect_pct": -4.9
+        "feature": "Station",
+        "effect_pct": -17.7
        },
        {
-        "feature": "Heating demand (3 days)",
-        "effect_pct": 4.8
+        "feature": "Last week's average",
+        "effect_pct": -14.0
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -5.6
+       },
+       {
+        "feature": "Minimum temperature",
+        "effect_pct": 5.7
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 3.4,
-      "low": 2.0,
-      "high": 4.8
+      "date": "2026-12-13",
+      "value": 4.5,
+      "low": 2.8,
+      "high": 6.3
      }
     ]
    }
@@ -699,10 +699,6 @@
   "HU0022A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 14.8
-     },
      {
       "date": "2026-10-27",
       "value": 20.2
@@ -878,61 +874,61 @@
      {
       "date": "2026-12-09",
       "value": 15.3
+     },
+     {
+      "date": "2026-12-10",
+      "value": 15.0
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 17.2,
-      "low": 11.4,
-      "high": 22.6
-     },
-     {
       "date": "2026-12-11",
-      "value": 14.6,
-      "low": 9.7,
-      "high": 19.3,
-      "drivers": [
-       {
-        "feature": "Wind from west/east",
-        "effect_pct": -8.9
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 7.2
-       },
-       {
-        "feature": "Mixing-layer height",
-        "effect_pct": -6.5
-       },
-       {
-        "feature": "Day-night temperature range",
-        "effect_pct": -4.6
-       },
-       {
-        "feature": "Yesterday's level",
-        "effect_pct": -4.2
-       },
-       {
-        "feature": "Station",
-        "effect_pct": 4.2
-       }
-      ]
+      "value": 13.9,
+      "low": 9.2,
+      "high": 18.4
      },
      {
       "date": "2026-12-12",
       "value": 11.0,
       "low": 7.2,
-      "high": 14.6
+      "high": 14.6,
+      "drivers": [
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": -14.0
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -13.0
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -13.0
+       },
+       {
+        "feature": "Station",
+        "effect_pct": 6.2
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 4.3
+       },
+       {
+        "feature": "Rain yesterday",
+        "effect_pct": -4.1
+       }
+      ]
+     },
+     {
+      "date": "2026-12-13",
+      "value": 12.5,
+      "low": 8.2,
+      "high": 16.5
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 9.4
-     },
      {
       "date": "2026-10-27",
       "value": 10.5
@@ -1108,61 +1104,61 @@
      {
       "date": "2026-12-09",
       "value": 12.4
+     },
+     {
+      "date": "2026-12-10",
+      "value": 9.2
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 11.6,
-      "low": 7.7,
-      "high": 15.7
+      "date": "2026-12-11",
+      "value": 9.7,
+      "low": 6.4,
+      "high": 13.1
      },
      {
-      "date": "2026-12-11",
-      "value": 10.3,
-      "low": 6.8,
-      "high": 13.9,
+      "date": "2026-12-12",
+      "value": 8.1,
+      "low": 5.2,
+      "high": 11.0,
       "drivers": [
        {
         "feature": "Wind from west/east",
-        "effect_pct": -10.0
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 10.7
+        "effect_pct": -16.8
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -8.1
+        "effect_pct": -15.6
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 8.1
        },
        {
         "feature": "Heating demand (3 days)",
-        "effect_pct": 5.0
+        "effect_pct": 5.3
        },
        {
         "feature": "Time of year",
-        "effect_pct": -4.4
+        "effect_pct": -4.9
        },
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 3.7
+        "feature": "Rain yesterday",
+        "effect_pct": -4.5
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 8.2,
-      "low": 5.3,
-      "high": 11.1
+      "date": "2026-12-13",
+      "value": 9.7,
+      "low": 6.4,
+      "high": 13.1
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 13.4
-     },
      {
       "date": "2026-10-27",
       "value": 27.7
@@ -1338,52 +1334,56 @@
      {
       "date": "2026-12-09",
       "value": 18.5
+     },
+     {
+      "date": "2026-12-10",
+      "value": 19.3
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 24.3,
-      "low": 17.9,
-      "high": 29.7
+      "date": "2026-12-11",
+      "value": 23.4,
+      "low": 17.2,
+      "high": 28.6
      },
      {
-      "date": "2026-12-11",
-      "value": 24.7,
-      "low": 18.2,
-      "high": 30.2,
+      "date": "2026-12-12",
+      "value": 14.1,
+      "low": 10.3,
+      "high": 17.4,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 20.8
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 11.4
-       },
-       {
         "feature": "Mean wind speed",
-        "effect_pct": -9.9
+        "effect_pct": -21.6
        },
        {
-        "feature": "Station",
-        "effect_pct": 6.6
+        "feature": "Yesterday's level",
+        "effect_pct": 20.3
        },
        {
         "feature": "Day of week",
-        "effect_pct": 4.3
+        "effect_pct": -9.8
        },
        {
-        "feature": "Wind yesterday",
-        "effect_pct": 4.1
+        "feature": "Station",
+        "effect_pct": 8.6
+       },
+       {
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": -6.7
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 6.7
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 15.0,
-      "low": 11.0,
-      "high": 18.5
+      "date": "2026-12-13",
+      "value": 17.9,
+      "low": 13.2,
+      "high": 22.0
      }
     ]
    }
@@ -1391,10 +1391,6 @@
   "HU0023A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 17.4
-     },
      {
       "date": "2026-10-27",
       "value": 15.5
@@ -1570,61 +1566,61 @@
      {
       "date": "2026-12-09",
       "value": 27.9
+     },
+     {
+      "date": "2026-12-10",
+      "value": 17.2
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 21.0,
-      "low": 14.1,
-      "high": 27.6
+      "date": "2026-12-11",
+      "value": 11.9,
+      "low": 7.8,
+      "high": 15.7
      },
      {
-      "date": "2026-12-11",
-      "value": 13.0,
-      "low": 8.6,
-      "high": 17.2,
+      "date": "2026-12-12",
+      "value": 16.7,
+      "low": 11.1,
+      "high": 22.1,
       "drivers": [
        {
-        "feature": "Rain yesterday",
-        "effect_pct": -9.5
+        "feature": "Yesterday's level",
+        "effect_pct": -22.1
        },
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -8.6
+        "feature": "Mixing-layer height",
+        "effect_pct": 12.1
+       },
+       {
+        "feature": "Minimum temperature",
+        "effect_pct": 7.1
+       },
+       {
+        "feature": "Rain yesterday",
+        "effect_pct": -6.0
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 7.3
+        "effect_pct": 5.2
        },
        {
-        "feature": "Station",
-        "effect_pct": -6.4
-       },
-       {
-        "feature": "Mean wind speed",
-        "effect_pct": -5.3
-       },
-       {
-        "feature": "Sunshine",
-        "effect_pct": -4.8
+        "feature": "Heating demand (3 days)",
+        "effect_pct": 3.4
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 20.0,
-      "low": 13.4,
-      "high": 26.4
+      "date": "2026-12-13",
+      "value": 16.2,
+      "low": 10.8,
+      "high": 21.3
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 12.4
-     },
      {
       "date": "2026-10-27",
       "value": 14.2
@@ -1800,52 +1796,56 @@
      {
       "date": "2026-12-09",
       "value": 20.6
+     },
+     {
+      "date": "2026-12-10",
+      "value": 15.8
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 15.8,
-      "low": 11.6,
-      "high": 19.4
+      "date": "2026-12-11",
+      "value": 11.1,
+      "low": 8.1,
+      "high": 13.7
      },
      {
-      "date": "2026-12-11",
-      "value": 11.6,
-      "low": 8.5,
-      "high": 14.3,
+      "date": "2026-12-12",
+      "value": 15.0,
+      "low": 11.0,
+      "high": 18.4,
       "drivers": [
        {
-        "feature": "Mean wind speed",
-        "effect_pct": -23.8
+        "feature": "Yesterday's level",
+        "effect_pct": -15.1
        },
        {
-        "feature": "Station",
-        "effect_pct": -9.3
+        "feature": "Wind yesterday",
+        "effect_pct": 15.7
+       },
+       {
+        "feature": "Day of week",
+        "effect_pct": -11.5
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 5.5
-       },
-       {
-        "feature": "Wind from south/north",
-        "effect_pct": -4.4
-       },
-       {
-        "feature": "Minimum temperature",
-        "effect_pct": 4.6
+        "effect_pct": 8.1
        },
        {
         "feature": "Humidity",
-        "effect_pct": -4.0
+        "effect_pct": -5.0
+       },
+       {
+        "feature": "Minimum temperature",
+        "effect_pct": 4.2
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 17.4,
-      "low": 12.7,
-      "high": 21.3
+      "date": "2026-12-13",
+      "value": 10.6,
+      "low": 7.7,
+      "high": 13.1
      }
     ]
    }
@@ -1853,10 +1853,6 @@
   "HU0024A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 7.4
-     },
      {
       "date": "2026-10-27",
       "value": 19.1
@@ -2032,61 +2028,61 @@
      {
       "date": "2026-12-09",
       "value": 19.0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 15.9
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 13.0,
-      "low": 8.6,
-      "high": 17.2
+      "date": "2026-12-11",
+      "value": 9.5,
+      "low": 6.2,
+      "high": 12.7
      },
      {
-      "date": "2026-12-11",
-      "value": 9.4,
-      "low": 6.1,
-      "high": 12.5,
+      "date": "2026-12-12",
+      "value": 9.5,
+      "low": 6.2,
+      "high": 12.6,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": -15.6
-       },
-       {
-        "feature": "Wind from west/east",
-        "effect_pct": -15.0
+        "effect_pct": -26.2
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -9.9
+        "effect_pct": -14.3
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -11.1
+       },
+       {
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -4.1
+       },
+       {
+        "feature": "Day of week",
+        "effect_pct": -3.9
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -5.9
-       },
-       {
-        "feature": "Day-night temperature range",
-        "effect_pct": -3.8
-       },
-       {
-        "feature": "Time of year",
         "effect_pct": -3.8
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 9.4,
-      "low": 6.1,
-      "high": 12.5
+      "date": "2026-12-13",
+      "value": 11.3,
+      "low": 7.4,
+      "high": 15.0
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 5.5
-     },
      {
       "date": "2026-10-27",
       "value": 15.2
@@ -2262,36 +2258,40 @@
      {
       "date": "2026-12-09",
       "value": 17.8
+     },
+     {
+      "date": "2026-12-10",
+      "value": 14.7
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 10.5,
-      "low": 6.9,
-      "high": 14.2
+      "date": "2026-12-11",
+      "value": 7.1,
+      "low": 4.6,
+      "high": 9.7
      },
      {
-      "date": "2026-12-11",
-      "value": 7.2,
-      "low": 4.6,
-      "high": 9.8,
+      "date": "2026-12-12",
+      "value": 7.4,
+      "low": 4.8,
+      "high": 10.1,
       "drivers": [
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -16.0
+        "feature": "Yesterday's level",
+        "effect_pct": -17.3
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -13.7
+        "effect_pct": -16.6
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -12.7
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 10.6
-       },
-       {
-        "feature": "Rain yesterday",
-        "effect_pct": -5.5
+        "effect_pct": 10.2
        },
        {
         "feature": "Time of year",
@@ -2299,24 +2299,20 @@
        },
        {
         "feature": "Heating demand (3 days)",
-        "effect_pct": 3.2
+        "effect_pct": 4.8
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 7.4,
-      "low": 4.8,
-      "high": 10.1
+      "date": "2026-12-13",
+      "value": 9.6,
+      "low": 6.3,
+      "high": 13.0
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": null
-     },
      {
       "date": "2026-10-27",
       "value": null
@@ -2492,52 +2488,56 @@
      {
       "date": "2026-12-09",
       "value": 25.0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 23.8
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 28.6,
-      "low": 21.2,
-      "high": 34.9
+      "date": "2026-12-11",
+      "value": 21.5,
+      "low": 15.8,
+      "high": 26.3
      },
      {
-      "date": "2026-12-11",
-      "value": 25.3,
-      "low": 18.6,
-      "high": 30.9,
+      "date": "2026-12-12",
+      "value": 17.5,
+      "low": 12.8,
+      "high": 21.4,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": 37.3
-       },
-       {
-        "feature": "Mean wind speed",
-        "effect_pct": -9.6
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 9.7
-       },
-       {
-        "feature": "Station",
-        "effect_pct": 9.7
-       },
-       {
-        "feature": "Night-time mixing-layer height",
-        "effect_pct": -5.1
+        "effect_pct": 16.8
        },
        {
         "feature": "Day of week",
-        "effect_pct": 4.9
+        "effect_pct": -12.7
+       },
+       {
+        "feature": "Wind yesterday",
+        "effect_pct": 11.1
+       },
+       {
+        "feature": "Station",
+        "effect_pct": 7.5
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 7.3
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -6.1
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 17.2,
-      "low": 12.7,
-      "high": 21.1
+      "date": "2026-12-13",
+      "value": 18.0,
+      "low": 13.2,
+      "high": 22.0
      }
     ]
    }
@@ -2545,10 +2545,6 @@
   "HU0025A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 11.9
-     },
      {
       "date": "2026-10-27",
       "value": 26.7
@@ -2724,61 +2720,61 @@
      {
       "date": "2026-12-09",
       "value": 12.9
+     },
+     {
+      "date": "2026-12-10",
+      "value": 19.2
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 13.9,
-      "low": 9.2,
-      "high": 18.4
+      "date": "2026-12-11",
+      "value": 11.5,
+      "low": 7.5,
+      "high": 15.2
      },
      {
-      "date": "2026-12-11",
-      "value": 10.4,
-      "low": 6.8,
-      "high": 13.9,
+      "date": "2026-12-12",
+      "value": 11.3,
+      "low": 7.4,
+      "high": 15.0,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": -15.3
-       },
-       {
-        "feature": "Wind from west/east",
-        "effect_pct": -14.0
+        "effect_pct": -20.3
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -10.7
+        "effect_pct": -13.3
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -8.9
        },
        {
         "feature": "Station",
-        "effect_pct": 8.6
+        "effect_pct": 9.2
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 6.8
+        "feature": "Day of week",
+        "effect_pct": -4.3
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -6.1
+        "effect_pct": -4.0
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 10.2,
-      "low": 6.6,
-      "high": 13.5
+      "date": "2026-12-13",
+      "value": 12.8,
+      "low": 8.4,
+      "high": 16.9
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 11.4
-     },
      {
       "date": "2026-10-27",
       "value": 18.1
@@ -2954,61 +2950,61 @@
      {
       "date": "2026-12-09",
       "value": 15.7
+     },
+     {
+      "date": "2026-12-10",
+      "value": 13.1
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 10.9,
-      "low": 7.2,
-      "high": 14.7
+      "date": "2026-12-11",
+      "value": 7.8,
+      "low": 5.0,
+      "high": 10.6
      },
      {
-      "date": "2026-12-11",
-      "value": 8.2,
-      "low": 5.4,
-      "high": 11.2,
+      "date": "2026-12-12",
+      "value": 9.0,
+      "low": 5.9,
+      "high": 12.3,
       "drivers": [
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -14.5
+        "feature": "Mixing-layer height",
+        "effect_pct": -15.1
        },
        {
-        "feature": "Mixing-layer height",
-        "effect_pct": -13.3
+        "feature": "Yesterday's level",
+        "effect_pct": -10.3
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -10.1
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 9.8
+        "effect_pct": 9.6
        },
        {
         "feature": "Station",
+        "effect_pct": 9.1
+       },
+       {
+        "feature": "Heating demand (3 days)",
         "effect_pct": 6.6
-       },
-       {
-        "feature": "Rain yesterday",
-        "effect_pct": -5.5
-       },
-       {
-        "feature": "Time of year",
-        "effect_pct": -4.9
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 9.6,
-      "low": 6.3,
-      "high": 13.0
+      "date": "2026-12-13",
+      "value": 11.2,
+      "low": 7.4,
+      "high": 15.2
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 18.7
-     },
      {
       "date": "2026-10-27",
       "value": 29.4
@@ -3184,52 +3180,56 @@
      {
       "date": "2026-12-09",
       "value": 22.2
+     },
+     {
+      "date": "2026-12-10",
+      "value": 18.2
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 23.8,
-      "low": 17.6,
-      "high": 29.1
+      "date": "2026-12-11",
+      "value": 18.1,
+      "low": 13.3,
+      "high": 22.2
      },
      {
-      "date": "2026-12-11",
-      "value": 20.9,
-      "low": 15.4,
-      "high": 25.6,
+      "date": "2026-12-12",
+      "value": 16.8,
+      "low": 12.4,
+      "high": 20.7,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 23.0
+        "feature": "Day of week",
+        "effect_pct": -12.1
        },
        {
-        "feature": "Mean wind speed",
-        "effect_pct": -11.2
+        "feature": "Yesterday's level",
+        "effect_pct": 10.9
+       },
+       {
+        "feature": "Wind yesterday",
+        "effect_pct": 10.2
        },
        {
         "feature": "Station",
-        "effect_pct": 8.3
+        "effect_pct": 9.8
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 6.8
+        "feature": "Mixing-layer height",
+        "effect_pct": -6.3
        },
        {
-        "feature": "Night-time mixing-layer height",
-        "effect_pct": -6.2
-       },
-       {
-        "feature": "Day of week",
-        "effect_pct": 5.0
+        "feature": "Mean wind speed",
+        "effect_pct": -5.3
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 16.6,
+      "date": "2026-12-13",
+      "value": 16.5,
       "low": 12.1,
-      "high": 20.3
+      "high": 20.2
      }
     ]
    }
@@ -3237,10 +3237,6 @@
   "HU0026A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 13.6
-     },
      {
       "date": "2026-10-27",
       "value": 20.9
@@ -3416,61 +3412,61 @@
      {
       "date": "2026-12-09",
       "value": 28.3
+     },
+     {
+      "date": "2026-12-10",
+      "value": 50.4
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 33.1,
-      "low": 22.4,
-      "high": 43.4
+      "date": "2026-12-11",
+      "value": 23.7,
+      "low": 15.9,
+      "high": 31.1
      },
      {
-      "date": "2026-12-11",
-      "value": 20.4,
-      "low": 13.7,
-      "high": 26.9,
+      "date": "2026-12-12",
+      "value": 20.3,
+      "low": 13.6,
+      "high": 26.7,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 30.0
+        "feature": "Wind from west/east",
+        "effect_pct": -9.7
        },
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -9.0
+        "feature": "Yesterday's level",
+        "effect_pct": 8.7
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 9.3
+        "effect_pct": 7.9
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -5.8
+        "effect_pct": -6.9
        },
        {
-        "feature": "Air pressure",
-        "effect_pct": -4.8
+        "feature": "Rain yesterday",
+        "effect_pct": -5.2
        },
        {
-        "feature": "Night-time mixing-layer height",
-        "effect_pct": -4.5
+        "feature": "Minimum temperature",
+        "effect_pct": 5.5
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 18.8,
-      "low": 12.5,
-      "high": 24.7
+      "date": "2026-12-13",
+      "value": 16.5,
+      "low": 11.0,
+      "high": 21.7
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 11.0
-     },
      {
       "date": "2026-10-27",
       "value": 16.6
@@ -3646,61 +3642,61 @@
      {
       "date": "2026-12-09",
       "value": 24.6
+     },
+     {
+      "date": "2026-12-10",
+      "value": 43.6
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 30.1,
-      "low": 20.4,
-      "high": 40.2
+      "date": "2026-12-11",
+      "value": 18.1,
+      "low": 12.2,
+      "high": 24.3
      },
      {
-      "date": "2026-12-11",
-      "value": 15.6,
-      "low": 10.4,
-      "high": 20.9,
+      "date": "2026-12-12",
+      "value": 18.8,
+      "low": 12.6,
+      "high": 25.1,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": 45.5
-       },
-       {
-        "feature": "Wind from west/east",
-        "effect_pct": -11.9
+        "effect_pct": 19.7
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 12.4
-       },
-       {
-        "feature": "Mixing-layer height",
-        "effect_pct": -10.1
-       },
-       {
-        "feature": "Air pressure",
-        "effect_pct": -6.7
+        "effect_pct": 11.5
        },
        {
         "feature": "Station",
-        "effect_pct": 5.1
+        "effect_pct": 9.6
+       },
+       {
+        "feature": "Heating demand (3 days)",
+        "effect_pct": 9.2
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -7.7
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -6.1
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 16.0,
-      "low": 10.7,
-      "high": 21.4
+      "date": "2026-12-13",
+      "value": 16.3,
+      "low": 10.9,
+      "high": 21.9
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 10.8
-     },
      {
       "date": "2026-10-27",
       "value": 12.1
@@ -3876,52 +3872,56 @@
      {
       "date": "2026-12-09",
       "value": 28.9
+     },
+     {
+      "date": "2026-12-10",
+      "value": 25.1
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 23.3,
-      "low": 17.2,
-      "high": 28.5
+      "date": "2026-12-11",
+      "value": 17.4,
+      "low": 12.8,
+      "high": 21.3
      },
      {
-      "date": "2026-12-11",
-      "value": 17.2,
-      "low": 12.6,
-      "high": 21.0,
+      "date": "2026-12-12",
+      "value": 13.8,
+      "low": 10.1,
+      "high": 17.0,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 18.7
-       },
-       {
         "feature": "Station",
-        "effect_pct": -9.7
-       },
-       {
-        "feature": "Wind yesterday",
-        "effect_pct": -5.1
-       },
-       {
-        "feature": "Mean wind speed",
-        "effect_pct": -4.7
-       },
-       {
-        "feature": "Night-time mixing-layer height",
-        "effect_pct": -4.6
+        "effect_pct": -10.9
        },
        {
         "feature": "Day of week",
-        "effect_pct": 4.3
+        "effect_pct": -10.2
+       },
+       {
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": -5.6
+       },
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": 5.4
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 4.9
+       },
+       {
+        "feature": "Minimum temperature",
+        "effect_pct": 3.9
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 13.7,
-      "low": 10.0,
-      "high": 16.8
+      "date": "2026-12-13",
+      "value": 11.9,
+      "low": 8.6,
+      "high": 14.6
      }
     ]
    }
@@ -3929,10 +3929,6 @@
   "HU0027A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 17.8
-     },
      {
       "date": "2026-10-27",
       "value": 21.5
@@ -4108,61 +4104,61 @@
      {
       "date": "2026-12-09",
       "value": 59.8
+     },
+     {
+      "date": "2026-12-10",
+      "value": 54.7
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 52.4,
-      "low": 35.5,
-      "high": 68.4
+      "date": "2026-12-11",
+      "value": 38.3,
+      "low": 25.9,
+      "high": 50.1
      },
      {
-      "date": "2026-12-11",
-      "value": 39.7,
-      "low": 26.8,
-      "high": 51.9,
+      "date": "2026-12-12",
+      "value": 33.6,
+      "low": 22.7,
+      "high": 44.0,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": 59.3
+        "effect_pct": 33.0
        },
        {
         "feature": "Station",
-        "effect_pct": 15.1
+        "effect_pct": 12.9
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 13.9
+        "effect_pct": 12.1
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -4.5
+        "effect_pct": -9.3
        },
        {
-        "feature": "Rain",
-        "effect_pct": -3.6
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -4.8
        },
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -3.5
+        "feature": "Day of week",
+        "effect_pct": -4.3
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 30.2,
-      "low": 20.3,
-      "high": 39.5
+      "date": "2026-12-13",
+      "value": 29.0,
+      "low": 19.5,
+      "high": 37.9
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 25.7
-     },
      {
       "date": "2026-10-27",
       "value": 27.2
@@ -4338,52 +4334,56 @@
      {
       "date": "2026-12-09",
       "value": 50.0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 34.2
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 39.1,
-      "low": 29.0,
-      "high": 47.7
+      "date": "2026-12-11",
+      "value": 33.6,
+      "low": 24.9,
+      "high": 41.0
      },
      {
-      "date": "2026-12-11",
-      "value": 36.8,
-      "low": 27.3,
-      "high": 44.9,
+      "date": "2026-12-12",
+      "value": 29.5,
+      "low": 21.8,
+      "high": 36.0,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": 50.9
+        "effect_pct": 40.7
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 25.0
-       },
-       {
-        "feature": "Station",
-        "effect_pct": 6.4
+        "effect_pct": 21.0
        },
        {
         "feature": "Day of week",
-        "effect_pct": 4.2
+        "effect_pct": -9.9
        },
        {
-        "feature": "Wind yesterday",
-        "effect_pct": -3.5
+        "feature": "Mean wind speed",
+        "effect_pct": 6.6
        },
        {
-        "feature": "Humidity",
-        "effect_pct": -2.6
+        "feature": "Minimum temperature",
+        "effect_pct": 4.8
+       },
+       {
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": 4.4
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 32.1,
-      "low": 23.8,
-      "high": 39.2
+      "date": "2026-12-13",
+      "value": 26.4,
+      "low": 19.5,
+      "high": 32.3
      }
     ]
    }
@@ -4391,10 +4391,6 @@
   "HU0028A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 20.4
-     },
      {
       "date": "2026-10-27",
       "value": 19.4
@@ -4570,61 +4566,61 @@
      {
       "date": "2026-12-09",
       "value": 37.7
+     },
+     {
+      "date": "2026-12-10",
+      "value": 23.1
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 35.0,
-      "low": 23.7,
-      "high": 45.8
+      "date": "2026-12-11",
+      "value": 23.1,
+      "low": 15.5,
+      "high": 30.3
      },
      {
-      "date": "2026-12-11",
-      "value": 28.7,
-      "low": 19.4,
-      "high": 37.7,
+      "date": "2026-12-12",
+      "value": 36.8,
+      "low": 24.9,
+      "high": 48.2,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 32.3
+        "feature": "Mixing-layer height",
+        "effect_pct": 26.5
        },
        {
         "feature": "Station",
-        "effect_pct": 15.3
+        "effect_pct": 11.8
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 9.7
+        "effect_pct": 9.0
+       },
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": 7.9
+       },
+       {
+        "feature": "Minimum temperature",
+        "effect_pct": 7.0
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -6.0
-       },
-       {
-        "feature": "Mean wind speed",
-        "effect_pct": -5.5
-       },
-       {
-        "feature": "Night-time mixing-layer height",
-        "effect_pct": 4.5
+        "effect_pct": -5.6
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 36.3,
-      "low": 24.5,
-      "high": 47.5
+      "date": "2026-12-13",
+      "value": 33.7,
+      "low": 22.8,
+      "high": 44.1
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 16.0
-     },
      {
       "date": "2026-10-27",
       "value": 11.3
@@ -4800,52 +4796,56 @@
      {
       "date": "2026-12-09",
       "value": 27.2
+     },
+     {
+      "date": "2026-12-10",
+      "value": 23.8
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 25.5,
-      "low": 18.8,
-      "high": 31.2
+      "date": "2026-12-11",
+      "value": 24.0,
+      "low": 17.7,
+      "high": 29.4
      },
      {
-      "date": "2026-12-11",
-      "value": 23.0,
-      "low": 17.0,
-      "high": 28.1,
+      "date": "2026-12-12",
+      "value": 26.1,
+      "low": 19.3,
+      "high": 31.8,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": 25.4
+        "effect_pct": 20.5
        },
        {
-        "feature": "Mean wind speed",
-        "effect_pct": -11.1
+        "feature": "Day of week",
+        "effect_pct": -9.7
        },
        {
         "feature": "Last week's average",
         "effect_pct": 9.3
        },
        {
-        "feature": "Night-time mixing-layer height",
-        "effect_pct": 6.3
+        "feature": "Wind yesterday",
+        "effect_pct": 7.4
        },
        {
-        "feature": "Day of week",
-        "effect_pct": 4.9
+        "feature": "Mean wind speed",
+        "effect_pct": 6.7
        },
        {
-        "feature": "Humidity",
-        "effect_pct": -4.3
+        "feature": "Mixing-layer height",
+        "effect_pct": 6.5
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 25.6,
-      "low": 18.9,
-      "high": 31.3
+      "date": "2026-12-13",
+      "value": 19.6,
+      "low": 14.4,
+      "high": 24.0
      }
     ]
    }
@@ -4853,10 +4853,6 @@
   "HU0029A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 11.5
-     },
      {
       "date": "2026-10-27",
       "value": 11.8
@@ -5032,52 +5028,56 @@
      {
       "date": "2026-12-09",
       "value": 13.6
+     },
+     {
+      "date": "2026-12-10",
+      "value": 25.9
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 20.0,
-      "low": 13.4,
-      "high": 26.4
+      "date": "2026-12-11",
+      "value": 15.6,
+      "low": 10.3,
+      "high": 20.6
      },
      {
-      "date": "2026-12-11",
-      "value": 14.7,
-      "low": 9.8,
-      "high": 19.5,
+      "date": "2026-12-12",
+      "value": 11.9,
+      "low": 7.8,
+      "high": 15.7,
       "drivers": [
        {
         "feature": "Wind from west/east",
-        "effect_pct": -10.7
+        "effect_pct": -8.8
        },
        {
         "feature": "Station",
-        "effect_pct": -7.1
-       },
-       {
-        "feature": "Rain",
-        "effect_pct": -5.7
+        "effect_pct": -8.3
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -5.3
+        "effect_pct": -8.0
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 4.0
+        "feature": "Yesterday's level",
+        "effect_pct": -7.8
        },
        {
-        "feature": "Mean wind speed",
-        "effect_pct": -3.1
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -5.0
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -4.4
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 12.1,
-      "low": 8.0,
-      "high": 16.1
+      "date": "2026-12-13",
+      "value": 13.8,
+      "low": 9.1,
+      "high": 18.2
      }
     ]
    }
@@ -5085,10 +5085,6 @@
   "HU0030A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 12.0
-     },
      {
       "date": "2026-10-27",
       "value": 22.3
@@ -5264,61 +5260,61 @@
      {
       "date": "2026-12-09",
       "value": 17.4
+     },
+     {
+      "date": "2026-12-10",
+      "value": 36.9
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 25.4,
-      "low": 17.1,
-      "high": 33.4
+      "date": "2026-12-11",
+      "value": 19.0,
+      "low": 12.7,
+      "high": 25.0
      },
      {
-      "date": "2026-12-11",
-      "value": 17.6,
-      "low": 11.7,
-      "high": 23.2,
+      "date": "2026-12-12",
+      "value": 14.7,
+      "low": 9.7,
+      "high": 19.4,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 12.0
-       },
-       {
         "feature": "Wind from west/east",
-        "effect_pct": -10.4
-       },
-       {
-        "feature": "Rain",
-        "effect_pct": -6.3
+        "effect_pct": -11.8
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -5.1
+        "effect_pct": -6.4
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 3.8
+        "feature": "Mixing-layer height",
+        "effect_pct": -4.7
        },
        {
-        "feature": "Mean wind speed",
-        "effect_pct": -3.4
+        "feature": "Day of week",
+        "effect_pct": -4.4
+       },
+       {
+        "feature": "Station",
+        "effect_pct": 4.3
+       },
+       {
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -4.0
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 15.5,
-      "low": 10.3,
-      "high": 20.5
+      "date": "2026-12-13",
+      "value": 17.9,
+      "low": 11.9,
+      "high": 23.5
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 7.5
-     },
      {
       "date": "2026-10-27",
       "value": 12.7
@@ -5494,52 +5490,56 @@
      {
       "date": "2026-12-09",
       "value": 13.5
+     },
+     {
+      "date": "2026-12-10",
+      "value": 31.0
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 19.4,
-      "low": 13.1,
-      "high": 26.0
+      "date": "2026-12-11",
+      "value": 13.1,
+      "low": 8.7,
+      "high": 17.7
      },
      {
-      "date": "2026-12-11",
-      "value": 11.2,
-      "low": 7.4,
-      "high": 15.2,
+      "date": "2026-12-12",
+      "value": 10.4,
+      "low": 6.9,
+      "high": 14.1,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 19.4
-       },
-       {
         "feature": "Wind from west/east",
-        "effect_pct": -10.7
+        "effect_pct": -9.6
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 8.7
+        "effect_pct": 9.5
        },
        {
-        "feature": "Rain",
-        "effect_pct": -5.5
+        "feature": "Mixing-layer height",
+        "effect_pct": -8.0
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -5.2
+        "effect_pct": -5.8
        },
        {
-        "feature": "Time of year",
-        "effect_pct": -5.0
+        "feature": "Yesterday's level",
+        "effect_pct": 5.1
+       },
+       {
+        "feature": "Heating demand (3 days)",
+        "effect_pct": 4.6
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 11.3,
-      "low": 7.5,
-      "high": 15.3
+      "date": "2026-12-13",
+      "value": 14.5,
+      "low": 9.7,
+      "high": 19.5
      }
     ]
    }
@@ -5547,10 +5547,6 @@
   "HU0031A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 7.5
-     },
      {
       "date": "2026-10-27",
       "value": 16.0
@@ -5726,61 +5722,61 @@
      {
       "date": "2026-12-09",
       "value": 28.5
+     },
+     {
+      "date": "2026-12-10",
+      "value": 19.0
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 19.6,
-      "low": 13.1,
-      "high": 25.8
+      "date": "2026-12-11",
+      "value": 12.7,
+      "low": 8.4,
+      "high": 16.8
      },
      {
-      "date": "2026-12-11",
-      "value": 13.5,
-      "low": 8.9,
-      "high": 17.9,
+      "date": "2026-12-12",
+      "value": 11.5,
+      "low": 7.5,
+      "high": 15.2,
       "drivers": [
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -11.0
+        "effect_pct": -17.5
+       },
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": -16.0
        },
        {
         "feature": "Wind from west/east",
-        "effect_pct": -9.6
-       },
-       {
-        "feature": "Rain yesterday",
-        "effect_pct": -8.2
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 4.8
+        "effect_pct": -10.6
        },
        {
         "feature": "Station",
-        "effect_pct": 4.2
+        "effect_pct": 5.9
        },
        {
-        "feature": "Minimum temperature",
-        "effect_pct": 4.2
+        "feature": "Time of year",
+        "effect_pct": -4.7
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 3.8
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 10.4,
-      "low": 6.8,
-      "high": 13.8
+      "date": "2026-12-13",
+      "value": 11.6,
+      "low": 7.6,
+      "high": 15.4
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 11.1
-     },
      {
       "date": "2026-10-27",
       "value": 15.2
@@ -5956,52 +5952,56 @@
      {
       "date": "2026-12-09",
       "value": 25.0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 22.7
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 20.1,
-      "low": 14.8,
-      "high": 24.6
+      "date": "2026-12-11",
+      "value": 18.6,
+      "low": 13.7,
+      "high": 22.8
      },
      {
-      "date": "2026-12-11",
-      "value": 17.6,
-      "low": 12.9,
-      "high": 21.6,
+      "date": "2026-12-12",
+      "value": 14.1,
+      "low": 10.3,
+      "high": 17.4,
       "drivers": [
        {
+        "feature": "Day of week",
+        "effect_pct": -10.0
+       },
+       {
         "feature": "Yesterday's level",
-        "effect_pct": 10.0
+        "effect_pct": 10.2
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 5.9
-       },
-       {
-        "feature": "Night-time mixing-layer height",
-        "effect_pct": -5.4
+        "feature": "Mean wind speed",
+        "effect_pct": -8.2
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -5.3
+        "effect_pct": -8.2
        },
        {
-        "feature": "Day of week",
-        "effect_pct": 4.9
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": -5.5
        },
        {
-        "feature": "Minimum temperature",
-        "effect_pct": 3.6
+        "feature": "Last week's average",
+        "effect_pct": 5.5
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 13.1,
-      "low": 9.6,
-      "high": 16.1
+      "date": "2026-12-13",
+      "value": 13.7,
+      "low": 10.0,
+      "high": 16.9
      }
     ]
    }
@@ -6009,10 +6009,6 @@
   "HU0032A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 8.5
-     },
      {
       "date": "2026-10-27",
       "value": 14.0
@@ -6188,61 +6184,61 @@
      {
       "date": "2026-12-09",
       "value": 13.1
+     },
+     {
+      "date": "2026-12-10",
+      "value": 9.9
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 15.7,
-      "low": 10.4,
-      "high": 20.7
+      "date": "2026-12-11",
+      "value": 10.8,
+      "low": 7.0,
+      "high": 14.3
      },
      {
-      "date": "2026-12-11",
-      "value": 12.3,
-      "low": 8.1,
-      "high": 16.2,
+      "date": "2026-12-12",
+      "value": 8.6,
+      "low": 5.5,
+      "high": 11.4,
       "drivers": [
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -15.4
+        "feature": "Yesterday's level",
+        "effect_pct": -22.6
        },
        {
-        "feature": "Yesterday's level",
-        "effect_pct": -7.9
+        "feature": "Wind from west/east",
+        "effect_pct": -20.6
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -5.2
+        "effect_pct": -11.6
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -5.1
+        "effect_pct": -4.0
+       },
+       {
+        "feature": "Station",
+        "effect_pct": -3.2
        },
        {
         "feature": "Mean wind speed",
-        "effect_pct": -3.7
-       },
-       {
-        "feature": "Day-night temperature range",
-        "effect_pct": -3.4
+        "effect_pct": -3.2
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 10.2,
-      "low": 6.7,
-      "high": 13.6
+      "date": "2026-12-13",
+      "value": 8.9,
+      "low": 5.8,
+      "high": 11.8
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 12.0
-     },
      {
       "date": "2026-10-27",
       "value": 15.7
@@ -6418,52 +6414,56 @@
      {
       "date": "2026-12-09",
       "value": 19.0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 18.7
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 17.6,
-      "low": 12.9,
-      "high": 21.5
+      "date": "2026-12-11",
+      "value": 13.9,
+      "low": 10.2,
+      "high": 17.1
      },
      {
-      "date": "2026-12-11",
-      "value": 13.6,
-      "low": 9.9,
-      "high": 16.8,
+      "date": "2026-12-12",
+      "value": 9.5,
+      "low": 6.8,
+      "high": 11.7,
       "drivers": [
        {
         "feature": "Mean wind speed",
-        "effect_pct": -15.4
-       },
-       {
-        "feature": "Station",
-        "effect_pct": -9.9
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 5.1
-       },
-       {
-        "feature": "Wind from west/east",
-        "effect_pct": -4.2
+        "effect_pct": -17.8
        },
        {
         "feature": "Day of week",
-        "effect_pct": 3.9
+        "effect_pct": -9.0
        },
        {
-        "feature": "Minimum temperature",
-        "effect_pct": 3.5
+        "feature": "Yesterday's level",
+        "effect_pct": -7.7
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -7.2
+       },
+       {
+        "feature": "Station",
+        "effect_pct": -6.7
+       },
+       {
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": -5.7
        }
       ]
      },
      {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "value": 9.7,
       "low": 7.0,
-      "high": 12.0
+      "high": 11.9
      }
     ]
    }
@@ -6471,10 +6471,6 @@
   "HU0033A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 11.7
-     },
      {
       "date": "2026-10-27",
       "value": 13.5
@@ -6650,61 +6646,61 @@
      {
       "date": "2026-12-09",
       "value": 10.0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 8.5
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 13.6,
-      "low": 9.0,
-      "high": 17.9
+      "date": "2026-12-11",
+      "value": 9.9,
+      "low": 6.4,
+      "high": 13.1
      },
      {
-      "date": "2026-12-11",
-      "value": 12.9,
-      "low": 8.5,
-      "high": 17.1,
+      "date": "2026-12-12",
+      "value": 9.6,
+      "low": 6.2,
+      "high": 12.7,
       "drivers": [
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -13.5
+        "feature": "Yesterday's level",
+        "effect_pct": -24.9
        },
        {
-        "feature": "Yesterday's level",
-        "effect_pct": -12.3
+        "feature": "Wind from west/east",
+        "effect_pct": -16.9
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -4.5
+        "effect_pct": -10.2
+       },
+       {
+        "feature": "Station",
+        "effect_pct": 5.3
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -3.8
+        "effect_pct": -4.8
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 3.8
-       },
-       {
-        "feature": "Mean wind speed",
-        "effect_pct": -3.1
+        "feature": "Day of week",
+        "effect_pct": -2.9
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 10.6,
-      "low": 6.9,
-      "high": 14.0
+      "date": "2026-12-13",
+      "value": 10.1,
+      "low": 6.6,
+      "high": 13.5
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 7.5
-     },
      {
       "date": "2026-10-27",
       "value": 7.4
@@ -6880,49 +6876,53 @@
      {
       "date": "2026-12-09",
       "value": 9.4
+     },
+     {
+      "date": "2026-12-10",
+      "value": 9.6
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 10.3,
-      "low": 6.8,
-      "high": 14.0
+      "date": "2026-12-11",
+      "value": 9.4,
+      "low": 6.2,
+      "high": 12.8
      },
      {
-      "date": "2026-12-11",
-      "value": 10.3,
-      "low": 6.8,
-      "high": 13.9,
+      "date": "2026-12-12",
+      "value": 8.3,
+      "low": 5.4,
+      "high": 11.3,
       "drivers": [
        {
         "feature": "Wind from west/east",
-        "effect_pct": -14.0
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 11.4
+        "effect_pct": -17.6
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -6.3
+        "effect_pct": -12.8
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 7.5
+       },
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": -5.6
        },
        {
         "feature": "Heating demand (3 days)",
-        "effect_pct": 4.1
+        "effect_pct": 5.0
        },
        {
-        "feature": "Time of year",
-        "effect_pct": -3.3
-       },
-       {
-        "feature": "Minimum temperature",
-        "effect_pct": 2.7
+        "feature": "Rain yesterday",
+        "effect_pct": -4.4
        }
       ]
      },
      {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "value": 8.6,
       "low": 5.6,
       "high": 11.7
@@ -6931,10 +6931,6 @@
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 10.4
-     },
      {
       "date": "2026-10-27",
       "value": 13.0
@@ -7110,52 +7106,56 @@
      {
       "date": "2026-12-09",
       "value": 15.9
+     },
+     {
+      "date": "2026-12-10",
+      "value": 14.5
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 16.8,
-      "low": 12.4,
-      "high": 20.7
+      "date": "2026-12-11",
+      "value": 13.2,
+      "low": 9.6,
+      "high": 16.2
      },
      {
-      "date": "2026-12-11",
-      "value": 14.7,
-      "low": 10.7,
-      "high": 18.0,
+      "date": "2026-12-12",
+      "value": 10.0,
+      "low": 7.3,
+      "high": 12.4,
       "drivers": [
        {
         "feature": "Mean wind speed",
-        "effect_pct": -14.0
-       },
-       {
-        "feature": "Station",
-        "effect_pct": -4.8
+        "effect_pct": -17.5
        },
        {
         "feature": "Day of week",
-        "effect_pct": 3.9
+        "effect_pct": -9.6
        },
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -3.6
+        "feature": "Yesterday's level",
+        "effect_pct": -8.7
        },
        {
         "feature": "Wind yesterday",
-        "effect_pct": 3.2
+        "effect_pct": 7.8
        },
        {
-        "feature": "Minimum temperature",
-        "effect_pct": 2.8
+        "feature": "Wind from west/east",
+        "effect_pct": -5.5
+       },
+       {
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": -5.3
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 12.0,
-      "low": 8.7,
-      "high": 14.8
+      "date": "2026-12-13",
+      "value": 9.3,
+      "low": 6.7,
+      "high": 11.5
      }
     ]
    }
@@ -7163,10 +7163,6 @@
   "HU0034A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 10.6
-     },
      {
       "date": "2026-10-27",
       "value": 10.4
@@ -7342,61 +7338,61 @@
      {
       "date": "2026-12-09",
       "value": 6.8
+     },
+     {
+      "date": "2026-12-10",
+      "value": 9.9
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "value": 11.2,
       "low": 7.3,
       "high": 14.8
      },
      {
-      "date": "2026-12-11",
-      "value": 10.2,
-      "low": 6.7,
-      "high": 13.6,
+      "date": "2026-12-12",
+      "value": 9.2,
+      "low": 6.0,
+      "high": 12.2,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": -20.5
+        "effect_pct": -19.2
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -11.3
        },
        {
         "feature": "Wind from west/east",
         "effect_pct": -11.1
        },
        {
-        "feature": "Mixing-layer height",
-        "effect_pct": -8.0
-       },
-       {
-        "feature": "Time of year",
-        "effect_pct": -4.8
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -4.0
        },
        {
         "feature": "Station",
-        "effect_pct": -4.5
+        "effect_pct": -3.9
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 3.3
+        "feature": "Rain yesterday",
+        "effect_pct": -3.8
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 8.5,
-      "low": 5.5,
-      "high": 11.3
+      "date": "2026-12-13",
+      "value": 11.0,
+      "low": 7.2,
+      "high": 14.6
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 8.3
-     },
      {
       "date": "2026-10-27",
       "value": 7.4
@@ -7572,61 +7568,61 @@
      {
       "date": "2026-12-09",
       "value": 7.9
+     },
+     {
+      "date": "2026-12-10",
+      "value": 8.9
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 10.5,
-      "low": 6.9,
-      "high": 14.2
+      "date": "2026-12-11",
+      "value": 9.6,
+      "low": 6.3,
+      "high": 13.0
      },
      {
-      "date": "2026-12-11",
-      "value": 9.9,
-      "low": 6.5,
-      "high": 13.4,
+      "date": "2026-12-12",
+      "value": 7.5,
+      "low": 4.9,
+      "high": 10.2,
       "drivers": [
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -10.4
+        "feature": "Mixing-layer height",
+        "effect_pct": -14.7
        },
        {
-        "feature": "Mixing-layer height",
-        "effect_pct": -9.8
+        "feature": "Wind from west/east",
+        "effect_pct": -9.9
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 9.9
+        "effect_pct": 5.9
        },
        {
         "feature": "Time of year",
         "effect_pct": -5.4
        },
        {
-        "feature": "Wind yesterday",
-        "effect_pct": 3.1
+        "feature": "Yesterday's level",
+        "effect_pct": -5.4
        },
        {
-        "feature": "Heating demand (3 days)",
-        "effect_pct": 2.3
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -4.1
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 7.5,
-      "low": 4.8,
-      "high": 10.2
+      "date": "2026-12-13",
+      "value": 10.0,
+      "low": 6.6,
+      "high": 13.5
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 8.0
-     },
      {
       "date": "2026-10-27",
       "value": 13.5
@@ -7802,52 +7798,56 @@
      {
       "date": "2026-12-09",
       "value": 10.3
+     },
+     {
+      "date": "2026-12-10",
+      "value": 9.6
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 12.6,
-      "low": 9.2,
-      "high": 15.5
+      "date": "2026-12-11",
+      "value": 9.7,
+      "low": 7.0,
+      "high": 12.0
      },
      {
-      "date": "2026-12-11",
-      "value": 9.1,
-      "low": 6.6,
-      "high": 11.3,
+      "date": "2026-12-12",
+      "value": 7.8,
+      "low": 5.6,
+      "high": 9.7,
       "drivers": [
        {
-        "feature": "Mean wind speed",
-        "effect_pct": -15.5
+        "feature": "Yesterday's level",
+        "effect_pct": -21.8
        },
        {
         "feature": "Last week's average",
-        "effect_pct": -11.9
-       },
-       {
-        "feature": "Yesterday's level",
-        "effect_pct": -10.8
-       },
-       {
-        "feature": "Wind from west/east",
-        "effect_pct": -5.5
-       },
-       {
-        "feature": "Night-time mixing-layer height",
-        "effect_pct": -4.7
+        "effect_pct": -13.2
        },
        {
         "feature": "Day of week",
-        "effect_pct": 3.9
+        "effect_pct": -8.7
+       },
+       {
+        "feature": "Mean wind speed",
+        "effect_pct": -8.3
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -5.6
+       },
+       {
+        "feature": "Wind yesterday",
+        "effect_pct": 5.5
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 7.2,
-      "low": 5.1,
-      "high": 8.9
+      "date": "2026-12-13",
+      "value": 8.5,
+      "low": 6.1,
+      "high": 10.6
      }
     ]
    }
@@ -7855,10 +7855,6 @@
   "HU0035A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 11.3
-     },
      {
       "date": "2026-10-27",
       "value": 17.9
@@ -8034,52 +8030,56 @@
      {
       "date": "2026-12-09",
       "value": 11.5
+     },
+     {
+      "date": "2026-12-10",
+      "value": 10.6
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 10.0,
-      "low": 6.5,
-      "high": 13.3
+      "date": "2026-12-11",
+      "value": 8.6,
+      "low": 5.6,
+      "high": 11.5
      },
      {
-      "date": "2026-12-11",
-      "value": 8.1,
-      "low": 5.2,
-      "high": 10.8,
+      "date": "2026-12-12",
+      "value": 5.7,
+      "low": 3.6,
+      "high": 7.7,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": -23.9
-       },
-       {
-        "feature": "Wind from west/east",
-        "effect_pct": -18.1
+        "effect_pct": -29.0
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -11.3
+        "effect_pct": -19.3
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -16.8
        },
        {
         "feature": "Station",
-        "effect_pct": -10.3
+        "effect_pct": -7.7
        },
        {
-        "feature": "Rain yesterday",
-        "effect_pct": -6.0
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": -6.6
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 3.7
+        "feature": "Time of year",
+        "effect_pct": -5.2
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 5.4,
-      "low": 3.4,
-      "high": 7.4
+      "date": "2026-12-13",
+      "value": 10.3,
+      "low": 6.8,
+      "high": 13.7
      }
     ]
    }
@@ -8087,10 +8087,6 @@
   "HU0036A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 12.8
-     },
      {
       "date": "2026-10-27",
       "value": 12.1
@@ -8266,52 +8262,286 @@
      {
       "date": "2026-12-09",
       "value": 10.7
+     },
+     {
+      "date": "2026-12-10",
+      "value": 7.7
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 10.0,
-      "low": 6.5,
-      "high": 13.3
+      "date": "2026-12-11",
+      "value": 7.3,
+      "low": 4.7,
+      "high": 9.8
      },
      {
-      "date": "2026-12-11",
-      "value": 8.3,
-      "low": 5.3,
-      "high": 11.1,
+      "date": "2026-12-12",
+      "value": 7.3,
+      "low": 4.7,
+      "high": 9.8,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": -23.9
+        "effect_pct": -32.3
        },
        {
         "feature": "Wind from west/east",
-        "effect_pct": -16.7
+        "effect_pct": -14.5
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -9.3
+        "effect_pct": -12.6
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -4.5
+        "effect_pct": -4.7
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 4.4
+        "feature": "Time of year",
+        "effect_pct": -3.5
        },
        {
-        "feature": "Air pressure",
-        "effect_pct": -3.9
+        "feature": "Heating demand",
+        "effect_pct": 3.4
        }
       ]
      },
      {
+      "date": "2026-12-13",
+      "value": 7.1,
+      "low": 4.5,
+      "high": 9.5
+     }
+    ]
+   },
+   "NO2": {
+    "recent": [
+     {
+      "date": "2026-10-27",
+      "value": 14.9
+     },
+     {
+      "date": "2026-10-28",
+      "value": null
+     },
+     {
+      "date": "2026-10-29",
+      "value": null
+     },
+     {
+      "date": "2026-10-30",
+      "value": 12.8
+     },
+     {
+      "date": "2026-10-31",
+      "value": null
+     },
+     {
+      "date": "2026-11-01",
+      "value": null
+     },
+     {
+      "date": "2026-11-02",
+      "value": null
+     },
+     {
+      "date": "2026-11-03",
+      "value": 7.0
+     },
+     {
+      "date": "2026-11-04",
+      "value": 13.0
+     },
+     {
+      "date": "2026-11-05",
+      "value": 16.4
+     },
+     {
+      "date": "2026-11-06",
+      "value": 17.5
+     },
+     {
+      "date": "2026-11-07",
+      "value": 20.9
+     },
+     {
+      "date": "2026-11-08",
+      "value": 22.6
+     },
+     {
+      "date": "2026-11-09",
+      "value": 28.4
+     },
+     {
+      "date": "2026-11-10",
+      "value": 20.4
+     },
+     {
+      "date": "2026-11-11",
+      "value": 15.5
+     },
+     {
+      "date": "2026-11-12",
+      "value": 16.4
+     },
+     {
+      "date": "2026-11-13",
+      "value": 7.6
+     },
+     {
+      "date": "2026-11-14",
+      "value": 9.8
+     },
+     {
+      "date": "2026-11-15",
+      "value": 16.8
+     },
+     {
+      "date": "2026-11-16",
+      "value": 17.2
+     },
+     {
+      "date": "2026-11-17",
+      "value": 12.7
+     },
+     {
+      "date": "2026-11-18",
+      "value": 8.5
+     },
+     {
+      "date": "2026-11-19",
+      "value": 16.2
+     },
+     {
+      "date": "2026-11-20",
+      "value": 10.5
+     },
+     {
+      "date": "2026-11-21",
+      "value": 8.3
+     },
+     {
+      "date": "2026-11-22",
+      "value": 15.2
+     },
+     {
+      "date": "2026-11-23",
+      "value": 5.6
+     },
+     {
+      "date": "2026-11-24",
+      "value": 6.4
+     },
+     {
+      "date": "2026-11-25",
+      "value": 23.1
+     },
+     {
+      "date": "2026-11-26",
+      "value": null
+     },
+     {
+      "date": "2026-11-27",
+      "value": null
+     },
+     {
+      "date": "2026-11-28",
+      "value": null
+     },
+     {
+      "date": "2026-11-29",
+      "value": null
+     },
+     {
+      "date": "2026-11-30",
+      "value": null
+     },
+     {
+      "date": "2026-12-01",
+      "value": null
+     },
+     {
+      "date": "2026-12-02",
+      "value": null
+     },
+     {
+      "date": "2026-12-03",
+      "value": null
+     },
+     {
+      "date": "2026-12-04",
+      "value": null
+     },
+     {
+      "date": "2026-12-05",
+      "value": null
+     },
+     {
+      "date": "2026-12-06",
+      "value": null
+     },
+     {
+      "date": "2026-12-07",
+      "value": null
+     },
+     {
+      "date": "2026-12-08",
+      "value": null
+     },
+     {
+      "date": "2026-12-09",
+      "value": null
+     },
+     {
+      "date": "2026-12-10",
+      "value": 10.9
+     }
+    ],
+    "forecast": [
+     {
+      "date": "2026-12-11",
+      "value": 10.1,
+      "low": 7.3,
+      "high": 12.5
+     },
+     {
       "date": "2026-12-12",
-      "value": 7.9,
-      "low": 5.1,
-      "high": 10.5
+      "value": 6.5,
+      "low": 4.6,
+      "high": 8.1,
+      "drivers": [
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": -22.5
+       },
+       {
+        "feature": "Mean wind speed",
+        "effect_pct": -14.9
+       },
+       {
+        "feature": "Station",
+        "effect_pct": -11.2
+       },
+       {
+        "feature": "Day of week",
+        "effect_pct": -8.7
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -8.5
+       },
+       {
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": -8.0
+       }
+      ]
+     },
+     {
+      "date": "2026-12-13",
+      "value": 6.7,
+      "low": 4.8,
+      "high": 8.4
      }
     ]
    }
@@ -8319,10 +8549,6 @@
   "HU0037A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 8.8
-     },
      {
       "date": "2026-10-27",
       "value": 11.8
@@ -8498,61 +8724,61 @@
      {
       "date": "2026-12-09",
       "value": 23.8
+     },
+     {
+      "date": "2026-12-10",
+      "value": 31.3
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 27.9,
-      "low": 18.8,
-      "high": 36.6
+      "date": "2026-12-11",
+      "value": 19.4,
+      "low": 13.0,
+      "high": 25.5
      },
      {
-      "date": "2026-12-11",
-      "value": 16.3,
-      "low": 10.9,
-      "high": 21.5,
+      "date": "2026-12-12",
+      "value": 13.7,
+      "low": 9.1,
+      "high": 18.2,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 16.6
+        "feature": "Mixing-layer height",
+        "effect_pct": -13.5
        },
        {
         "feature": "Wind from west/east",
-        "effect_pct": -7.5
+        "effect_pct": -8.1
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -7.1
+        "effect_pct": -5.0
+       },
+       {
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -4.7
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 5.4
+        "effect_pct": 3.4
        },
        {
-        "feature": "Mixing-layer height",
-        "effect_pct": -4.8
-       },
-       {
-        "feature": "Time of year",
-        "effect_pct": -4.1
+        "feature": "Rain",
+        "effect_pct": 3.3
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 13.3,
-      "low": 8.8,
-      "high": 17.6
+      "date": "2026-12-13",
+      "value": 19.6,
+      "low": 13.1,
+      "high": 25.8
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 11.3
-     },
      {
       "date": "2026-10-27",
       "value": 12.5
@@ -8728,52 +8954,56 @@
      {
       "date": "2026-12-09",
       "value": 19.4
+     },
+     {
+      "date": "2026-12-10",
+      "value": 20.1
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 22.1,
-      "low": 16.3,
-      "high": 27.1
+      "date": "2026-12-11",
+      "value": 17.2,
+      "low": 12.6,
+      "high": 21.0
      },
      {
-      "date": "2026-12-11",
-      "value": 17.0,
-      "low": 12.5,
-      "high": 20.8,
+      "date": "2026-12-12",
+      "value": 15.7,
+      "low": 11.5,
+      "high": 19.3,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 9.8
-       },
-       {
-        "feature": "Mean wind speed",
-        "effect_pct": -5.7
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 4.4
-       },
-       {
         "feature": "Day of week",
-        "effect_pct": 4.4
-       },
-       {
-        "feature": "Wind yesterday",
-        "effect_pct": -3.4
+        "effect_pct": -9.5
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -3.2
+        "effect_pct": -5.8
+       },
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": 6.1
+       },
+       {
+        "feature": "Wind yesterday",
+        "effect_pct": 3.5
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 3.0
+       },
+       {
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -2.3
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 13.5,
-      "low": 9.9,
-      "high": 16.6
+      "date": "2026-12-13",
+      "value": 16.0,
+      "low": 11.8,
+      "high": 19.7
      }
     ]
    }
@@ -8781,10 +9011,6 @@
   "HU0038A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 15.0
-     },
      {
       "date": "2026-10-27",
       "value": 17.8
@@ -8960,61 +9186,61 @@
      {
       "date": "2026-12-09",
       "value": 38.8
+     },
+     {
+      "date": "2026-12-10",
+      "value": 58.9
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 43.1,
-      "low": 29.2,
-      "high": 56.3
+      "date": "2026-12-11",
+      "value": 41.2,
+      "low": 27.9,
+      "high": 53.9
      },
      {
-      "date": "2026-12-11",
-      "value": 33.8,
-      "low": 22.8,
-      "high": 44.2,
+      "date": "2026-12-12",
+      "value": 32.1,
+      "low": 21.7,
+      "high": 42.0,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": 44.7
+        "effect_pct": 39.8
        },
        {
         "feature": "Station",
-        "effect_pct": 10.5
+        "effect_pct": 14.5
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 9.8
+        "effect_pct": 11.3
        },
        {
-        "feature": "Mean wind speed",
-        "effect_pct": -6.7
+        "feature": "Rain yesterday",
+        "effect_pct": -7.0
        },
        {
-        "feature": "Temperature change since yesterday",
-        "effect_pct": 4.0
+        "feature": "Mixing-layer height",
+        "effect_pct": -5.3
        },
        {
         "feature": "Wind from west/east",
-        "effect_pct": 3.8
+        "effect_pct": -5.0
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 27.1,
-      "low": 18.2,
-      "high": 35.5
+      "date": "2026-12-13",
+      "value": 29.5,
+      "low": 19.9,
+      "high": 38.7
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 9.9
-     },
      {
       "date": "2026-10-27",
       "value": 11.9
@@ -9190,52 +9416,56 @@
      {
       "date": "2026-12-09",
       "value": 24.1
+     },
+     {
+      "date": "2026-12-10",
+      "value": 23.0
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 22.0,
-      "low": 16.2,
-      "high": 26.9
+      "date": "2026-12-11",
+      "value": 18.9,
+      "low": 13.9,
+      "high": 23.1
      },
      {
-      "date": "2026-12-11",
-      "value": 16.5,
-      "low": 12.1,
-      "high": 20.3,
+      "date": "2026-12-12",
+      "value": 16.2,
+      "low": 11.9,
+      "high": 19.9,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 12.8
-       },
-       {
         "feature": "Station",
-        "effect_pct": -9.6
-       },
-       {
-        "feature": "Mean wind speed",
-        "effect_pct": -9.1
-       },
-       {
-        "feature": "Wind yesterday",
-        "effect_pct": -4.4
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 3.8
+        "effect_pct": -11.9
        },
        {
         "feature": "Day of week",
-        "effect_pct": 3.7
+        "effect_pct": -9.3
+       },
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": 7.9
+       },
+       {
+        "feature": "Mean wind speed",
+        "effect_pct": 5.7
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 5.2
+       },
+       {
+        "feature": "Minimum temperature",
+        "effect_pct": 4.4
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 14.0,
-      "low": 10.3,
-      "high": 17.3
+      "date": "2026-12-13",
+      "value": 15.1,
+      "low": 11.1,
+      "high": 18.5
      }
     ]
    }
@@ -9243,10 +9473,6 @@
   "HU0039A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 12.2
-     },
      {
       "date": "2026-10-27",
       "value": 13.7
@@ -9422,61 +9648,61 @@
      {
       "date": "2026-12-09",
       "value": 15.1
+     },
+     {
+      "date": "2026-12-10",
+      "value": 11.7
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 17.2,
-      "low": 11.4,
-      "high": 22.6
+      "date": "2026-12-11",
+      "value": 10.9,
+      "low": 7.1,
+      "high": 14.5
      },
      {
-      "date": "2026-12-11",
-      "value": 12.9,
-      "low": 8.5,
-      "high": 17.1,
+      "date": "2026-12-12",
+      "value": 11.8,
+      "low": 7.8,
+      "high": 15.6,
       "drivers": [
        {
-        "feature": "Mixing-layer height",
-        "effect_pct": -8.6
-       },
-       {
-        "feature": "Station",
-        "effect_pct": -6.8
-       },
-       {
         "feature": "Yesterday's level",
-        "effect_pct": -5.6
+        "effect_pct": -22.4
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 5.7
+        "feature": "Mixing-layer height",
+        "effect_pct": -11.8
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -4.5
+        "effect_pct": -5.2
        },
        {
-        "feature": "Day-night temperature range",
+        "feature": "Wind from west/east",
+        "effect_pct": -5.0
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 4.0
+       },
+       {
+        "feature": "Station",
         "effect_pct": -3.7
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 12.7,
-      "low": 8.4,
-      "high": 16.9
+      "date": "2026-12-13",
+      "value": 11.3,
+      "low": 7.4,
+      "high": 15.0
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 9.1
-     },
      {
       "date": "2026-10-27",
       "value": 9.8
@@ -9652,52 +9878,56 @@
      {
       "date": "2026-12-09",
       "value": 13.5
+     },
+     {
+      "date": "2026-12-10",
+      "value": 27.1
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 15.3,
-      "low": 10.2,
-      "high": 20.6
+      "date": "2026-12-11",
+      "value": 12.0,
+      "low": 7.9,
+      "high": 16.2
      },
      {
-      "date": "2026-12-11",
-      "value": 11.0,
-      "low": 7.3,
-      "high": 14.9,
+      "date": "2026-12-12",
+      "value": 9.7,
+      "low": 6.3,
+      "high": 13.1,
       "drivers": [
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -13.7
+        "effect_pct": -17.1
        },
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 12.5
+        "feature": "Wind from west/east",
+        "effect_pct": -8.0
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 10.7
+        "effect_pct": 8.2
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -5.2
+        "effect_pct": -6.0
        },
        {
         "feature": "Time of year",
-        "effect_pct": -5.2
+        "effect_pct": -5.4
        },
        {
-        "feature": "Rain",
-        "effect_pct": -3.4
+        "feature": "Heating demand (3 days)",
+        "effect_pct": 4.7
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 11.5,
-      "low": 7.6,
-      "high": 15.5
+      "date": "2026-12-13",
+      "value": 11.8,
+      "low": 7.8,
+      "high": 15.9
      }
     ]
    }
@@ -9705,10 +9935,6 @@
   "HU0040A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 10.7
-     },
      {
       "date": "2026-10-27",
       "value": 15.5
@@ -9884,61 +10110,61 @@
      {
       "date": "2026-12-09",
       "value": 6.3
+     },
+     {
+      "date": "2026-12-10",
+      "value": 13.0
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 9.4,
-      "low": 6.1,
-      "high": 12.5
-     },
-     {
       "date": "2026-12-11",
-      "value": 7.9,
-      "low": 5.1,
-      "high": 10.6,
-      "drivers": [
-       {
-        "feature": "Yesterday's level",
-        "effect_pct": -26.7
-       },
-       {
-        "feature": "Station",
-        "effect_pct": -12.8
-       },
-       {
-        "feature": "Mixing-layer height",
-        "effect_pct": -9.9
-       },
-       {
-        "feature": "Wind from west/east",
-        "effect_pct": -9.6
-       },
-       {
-        "feature": "Rain yesterday",
-        "effect_pct": -6.5
-       },
-       {
-        "feature": "Time of year",
-        "effect_pct": -3.8
-       }
-      ]
+      "value": 9.2,
+      "low": 6.0,
+      "high": 12.2
      },
      {
       "date": "2026-12-12",
       "value": 5.8,
       "low": 3.7,
-      "high": 7.8
+      "high": 7.9,
+      "drivers": [
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": -26.6
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -17.1
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -17.0
+       },
+       {
+        "feature": "Station",
+        "effect_pct": -11.2
+       },
+       {
+        "feature": "Time of year",
+        "effect_pct": -5.1
+       },
+       {
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": -4.7
+       }
+      ]
+     },
+     {
+      "date": "2026-12-13",
+      "value": 9.6,
+      "low": 6.2,
+      "high": 12.7
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 2.8
-     },
      {
       "date": "2026-10-27",
       "value": 5.8
@@ -10114,52 +10340,56 @@
      {
       "date": "2026-12-09",
       "value": 8.2
+     },
+     {
+      "date": "2026-12-10",
+      "value": 7.1
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 9.5,
-      "low": 6.9,
-      "high": 11.8
+      "date": "2026-12-11",
+      "value": 7.1,
+      "low": 5.1,
+      "high": 8.9
      },
      {
-      "date": "2026-12-11",
-      "value": 8.5,
-      "low": 6.1,
-      "high": 10.5,
+      "date": "2026-12-12",
+      "value": 4.8,
+      "low": 3.3,
+      "high": 6.0,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": -21.5
-       },
-       {
-        "feature": "Station",
-        "effect_pct": -11.2
+        "effect_pct": -32.1
        },
        {
         "feature": "Mean wind speed",
-        "effect_pct": -9.2
+        "effect_pct": -14.7
        },
        {
         "feature": "Last week's average",
-        "effect_pct": -8.6
+        "effect_pct": -13.6
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -4.6
+        "effect_pct": -10.2
+       },
+       {
+        "feature": "Station",
+        "effect_pct": -8.4
        },
        {
         "feature": "Day of week",
-        "effect_pct": 4.0
+        "effect_pct": -6.7
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 5.0,
-      "low": 3.5,
-      "high": 6.3
+      "date": "2026-12-13",
+      "value": 6.1,
+      "low": 4.3,
+      "high": 7.6
      }
     ]
    }
@@ -10167,10 +10397,6 @@
   "HU0041A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 14.8
-     },
      {
       "date": "2026-10-27",
       "value": 18.4
@@ -10346,61 +10572,61 @@
      {
       "date": "2026-12-09",
       "value": 13.2
+     },
+     {
+      "date": "2026-12-10",
+      "value": 9.8
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 15.5,
-      "low": 10.3,
-      "high": 20.4
+      "date": "2026-12-11",
+      "value": 10.7,
+      "low": 7.0,
+      "high": 14.2
      },
      {
-      "date": "2026-12-11",
-      "value": 12.3,
-      "low": 8.1,
-      "high": 16.3,
+      "date": "2026-12-12",
+      "value": 9.5,
+      "low": 6.2,
+      "high": 12.7,
       "drivers": [
        {
-        "feature": "Station",
-        "effect_pct": 14.9
+        "feature": "Yesterday's level",
+        "effect_pct": -25.5
        },
        {
         "feature": "Wind from west/east",
-        "effect_pct": -12.5
-       },
-       {
-        "feature": "Yesterday's level",
-        "effect_pct": -11.2
+        "effect_pct": -12.4
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -8.7
+        "effect_pct": -12.1
+       },
+       {
+        "feature": "Station",
+        "effect_pct": 13.8
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -5.8
+        "effect_pct": -4.2
        },
        {
-        "feature": "Rain",
-        "effect_pct": -4.1
+        "feature": "Time of year",
+        "effect_pct": -3.9
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 10.7,
-      "low": 7.0,
-      "high": 14.3
+      "date": "2026-12-13",
+      "value": 9.8,
+      "low": 6.4,
+      "high": 13.0
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 16.3
-     },
      {
       "date": "2026-10-27",
       "value": 27.0
@@ -10576,52 +10802,56 @@
      {
       "date": "2026-12-09",
       "value": 25.0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 23.7
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 27.4,
-      "low": 20.3,
-      "high": 33.5
+      "date": "2026-12-11",
+      "value": 27.0,
+      "low": 20.0,
+      "high": 33.0
      },
      {
-      "date": "2026-12-11",
-      "value": 26.9,
-      "low": 19.9,
-      "high": 32.8,
+      "date": "2026-12-12",
+      "value": 15.8,
+      "low": 11.6,
+      "high": 19.4,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": 35.9
-       },
-       {
-        "feature": "Station",
-        "effect_pct": 15.2
+        "effect_pct": 31.5
        },
        {
         "feature": "Mean wind speed",
-        "effect_pct": -11.4
+        "effect_pct": -16.8
+       },
+       {
+        "feature": "Day of week",
+        "effect_pct": -11.3
+       },
+       {
+        "feature": "Station",
+        "effect_pct": 11.0
        },
        {
         "feature": "Wind yesterday",
-        "effect_pct": 8.2
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 7.3
+        "effect_pct": 8.5
        },
        {
         "feature": "Night-time mixing-layer height",
-        "effect_pct": -5.3
+        "effect_pct": -7.3
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 18.8,
-      "low": 13.9,
-      "high": 23.1
+      "date": "2026-12-13",
+      "value": 20.0,
+      "low": 14.7,
+      "high": 24.5
      }
     ]
    }
@@ -10629,10 +10859,6 @@
   "HU0042A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 6.5
-     },
      {
       "date": "2026-10-27",
       "value": 10.9
@@ -10808,61 +11034,61 @@
      {
       "date": "2026-12-09",
       "value": 15.2
+     },
+     {
+      "date": "2026-12-10",
+      "value": 11.5
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 16.9,
-      "low": 11.3,
-      "high": 22.3
+      "date": "2026-12-11",
+      "value": 10.8,
+      "low": 7.1,
+      "high": 14.3
      },
      {
-      "date": "2026-12-11",
-      "value": 13.2,
-      "low": 8.7,
-      "high": 17.4,
+      "date": "2026-12-12",
+      "value": 8.1,
+      "low": 5.2,
+      "high": 10.9,
       "drivers": [
        {
+        "feature": "Yesterday's level",
+        "effect_pct": -23.3
+       },
+       {
         "feature": "Wind from west/east",
-        "effect_pct": -9.7
+        "effect_pct": -17.2
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -6.0
+        "effect_pct": -11.6
        },
        {
-        "feature": "Yesterday's level",
-        "effect_pct": -5.7
-       },
-       {
-        "feature": "Day-night temperature range",
-        "effect_pct": -3.9
-       },
-       {
-        "feature": "Rain",
-        "effect_pct": -3.6
+        "feature": "Time of year",
+        "effect_pct": -4.2
        },
        {
         "feature": "Mean wind speed",
-        "effect_pct": -3.4
+        "effect_pct": -3.9
+       },
+       {
+        "feature": "Rain yesterday",
+        "effect_pct": -3.8
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 9.0,
-      "low": 5.9,
-      "high": 12.1
+      "date": "2026-12-13",
+      "value": 10.4,
+      "low": 6.8,
+      "high": 13.9
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 12.9
-     },
      {
       "date": "2026-10-27",
       "value": 28.3
@@ -11038,52 +11264,56 @@
      {
       "date": "2026-12-09",
       "value": 21.3
+     },
+     {
+      "date": "2026-12-10",
+      "value": 22.1
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 23.7,
-      "low": 17.5,
-      "high": 28.9
+      "date": "2026-12-11",
+      "value": 24.3,
+      "low": 18.0,
+      "high": 29.7
      },
      {
-      "date": "2026-12-11",
-      "value": 24.1,
-      "low": 17.8,
-      "high": 29.5,
+      "date": "2026-12-12",
+      "value": 13.0,
+      "low": 9.5,
+      "high": 16.0,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 20.7
-       },
-       {
         "feature": "Mean wind speed",
-        "effect_pct": -8.2
+        "effect_pct": -20.8
        },
        {
-        "feature": "Station",
-        "effect_pct": 8.8
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 5.0
+        "feature": "Yesterday's level",
+        "effect_pct": 21.2
        },
        {
         "feature": "Day of week",
-        "effect_pct": 4.6
+        "effect_pct": -9.7
        },
        {
-        "feature": "Minimum temperature",
-        "effect_pct": 4.0
+        "feature": "Night-time mixing-layer height",
+        "effect_pct": -6.1
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -5.4
+       },
+       {
+        "feature": "Station",
+        "effect_pct": 4.9
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 13.7,
-      "low": 10.0,
-      "high": 16.8
+      "date": "2026-12-13",
+      "value": 17.1,
+      "low": 12.5,
+      "high": 21.0
      }
     ]
    }
@@ -11091,10 +11321,6 @@
   "HU0044A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 15.0
-     },
      {
       "date": "2026-10-27",
       "value": 17.1
@@ -11270,61 +11496,61 @@
      {
       "date": "2026-12-09",
       "value": 31.0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 31.8
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 30.4,
-      "low": 20.5,
-      "high": 39.9
+      "date": "2026-12-11",
+      "value": 22.1,
+      "low": 14.8,
+      "high": 29.0
      },
      {
-      "date": "2026-12-11",
-      "value": 20.0,
-      "low": 13.3,
-      "high": 26.3,
+      "date": "2026-12-12",
+      "value": 26.2,
+      "low": 17.6,
+      "high": 34.4,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 22.7
+        "feature": "Mixing-layer height",
+        "effect_pct": 28.4
        },
        {
         "feature": "Station",
-        "effect_pct": -8.2
+        "effect_pct": -10.8
        },
        {
-        "feature": "Mixing-layer height",
-        "effect_pct": 8.2
+        "feature": "Rain yesterday",
+        "effect_pct": -8.0
        },
        {
-        "feature": "Rain",
-        "effect_pct": -7.0
+        "feature": "Minimum temperature",
+        "effect_pct": 6.4
        },
        {
-        "feature": "Last week's average",
-        "effect_pct": 7.0
+        "feature": "Temperature change since yesterday",
+        "effect_pct": -4.0
        },
        {
-        "feature": "Mean wind speed",
-        "effect_pct": -5.4
+        "feature": "Yesterday's level",
+        "effect_pct": 4.1
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 23.1,
-      "low": 15.5,
-      "high": 30.3
+      "date": "2026-12-13",
+      "value": 26.5,
+      "low": 17.8,
+      "high": 34.7
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 12.6
-     },
      {
       "date": "2026-10-27",
       "value": 11.3
@@ -11500,52 +11726,56 @@
      {
       "date": "2026-12-09",
       "value": 25.6
+     },
+     {
+      "date": "2026-12-10",
+      "value": 26.5
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 25.6,
-      "low": 17.3,
-      "high": 34.2
+      "date": "2026-12-11",
+      "value": 17.2,
+      "low": 11.6,
+      "high": 23.1
      },
      {
-      "date": "2026-12-11",
-      "value": 15.9,
-      "low": 10.7,
-      "high": 21.4,
+      "date": "2026-12-12",
+      "value": 17.3,
+      "low": 11.6,
+      "high": 23.2,
       "drivers": [
        {
+        "feature": "Mixing-layer height",
+        "effect_pct": 20.6
+       },
+       {
         "feature": "Yesterday's level",
-        "effect_pct": 43.8
+        "effect_pct": 18.6
+       },
+       {
+        "feature": "Station",
+        "effect_pct": -10.6
+       },
+       {
+        "feature": "Rain yesterday",
+        "effect_pct": -9.9
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 10.5
+        "effect_pct": 9.8
        },
        {
-        "feature": "Mixing-layer height",
-        "effect_pct": 8.5
-       },
-       {
-        "feature": "Rain",
-        "effect_pct": -7.6
-       },
-       {
-        "feature": "Wind from south/north",
-        "effect_pct": 5.1
-       },
-       {
-        "feature": "Mean wind speed",
-        "effect_pct": -4.6
+        "feature": "Minimum temperature",
+        "effect_pct": 6.7
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 17.8,
-      "low": 12.0,
-      "high": 23.9
+      "date": "2026-12-13",
+      "value": 21.9,
+      "low": 14.8,
+      "high": 29.3
      }
     ]
    }
@@ -11553,10 +11783,6 @@
   "HU0045A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 14.2
-     },
      {
       "date": "2026-10-27",
       "value": 18.9
@@ -11732,61 +11958,61 @@
      {
       "date": "2026-12-09",
       "value": 7.2
+     },
+     {
+      "date": "2026-12-10",
+      "value": 6.7
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 9.3,
-      "low": 6.1,
-      "high": 12.4
+      "date": "2026-12-11",
+      "value": 7.9,
+      "low": 5.1,
+      "high": 10.5
      },
      {
-      "date": "2026-12-11",
-      "value": 8.5,
-      "low": 5.5,
-      "high": 11.4,
+      "date": "2026-12-12",
+      "value": 6.7,
+      "low": 4.3,
+      "high": 9.1,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": -26.7
+        "effect_pct": -31.6
        },
        {
         "feature": "Wind from west/east",
-        "effect_pct": -16.1
+        "effect_pct": -15.5
        },
        {
         "feature": "Mixing-layer height",
-        "effect_pct": -9.5
-       },
-       {
-        "feature": "Station",
-        "effect_pct": 5.3
+        "effect_pct": -13.4
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -4.5
+        "effect_pct": -5.0
        },
        {
         "feature": "Night-time mixing-layer height",
-        "effect_pct": -4.3
+        "effect_pct": -4.2
+       },
+       {
+        "feature": "Time of year",
+        "effect_pct": -3.7
        }
       ]
      },
      {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "value": 7.2,
       "low": 4.6,
-      "high": 9.6
+      "high": 9.7
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 19.2
-     },
      {
       "date": "2026-10-27",
       "value": 36.9
@@ -11962,52 +12188,56 @@
      {
       "date": "2026-12-09",
       "value": 25.6
+     },
+     {
+      "date": "2026-12-10",
+      "value": 25.3
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 30.4,
-      "low": 22.5,
-      "high": 37.1
+      "date": "2026-12-11",
+      "value": 31.0,
+      "low": 23.0,
+      "high": 37.9
      },
      {
-      "date": "2026-12-11",
-      "value": 30.2,
-      "low": 22.4,
-      "high": 36.9,
+      "date": "2026-12-12",
+      "value": 18.3,
+      "low": 13.5,
+      "high": 22.4,
       "drivers": [
        {
         "feature": "Yesterday's level",
-        "effect_pct": 42.5
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 15.5
-       },
-       {
-        "feature": "Station",
-        "effect_pct": 14.8
+        "effect_pct": 39.3
        },
        {
         "feature": "Mean wind speed",
-        "effect_pct": -11.2
+        "effect_pct": -15.9
        },
        {
-        "feature": "Wind yesterday",
-        "effect_pct": 7.9
+        "feature": "Last week's average",
+        "effect_pct": 13.9
+       },
+       {
+        "feature": "Day of week",
+        "effect_pct": -10.0
+       },
+       {
+        "feature": "Station",
+        "effect_pct": 10.3
        },
        {
         "feature": "Night-time mixing-layer height",
-        "effect_pct": -6.7
+        "effect_pct": -8.6
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 21.5,
-      "low": 15.8,
-      "high": 26.3
+      "date": "2026-12-13",
+      "value": 22.5,
+      "low": 16.6,
+      "high": 27.5
      }
     ]
    }
@@ -12015,10 +12245,6 @@
   "HU0057A": {
    "PM10": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 14.2
-     },
      {
       "date": "2026-10-27",
       "value": 15.6
@@ -12194,61 +12420,61 @@
      {
       "date": "2026-12-09",
       "value": 11.3
+     },
+     {
+      "date": "2026-12-10",
+      "value": 16.4
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 21.0,
-      "low": 14.1,
-      "high": 27.6
+      "date": "2026-12-11",
+      "value": 14.9,
+      "low": 9.9,
+      "high": 19.7
      },
      {
-      "date": "2026-12-11",
-      "value": 16.6,
-      "low": 11.0,
-      "high": 21.8,
+      "date": "2026-12-12",
+      "value": 12.6,
+      "low": 8.3,
+      "high": 16.7,
       "drivers": [
        {
-        "feature": "Rain",
-        "effect_pct": -7.7
-       },
-       {
-        "feature": "Rain yesterday",
-        "effect_pct": -6.8
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 5.1
-       },
-       {
-        "feature": "Day-night temperature range",
-        "effect_pct": -4.0
+        "feature": "Mixing-layer height",
+        "effect_pct": -13.0
        },
        {
         "feature": "Yesterday's level",
-        "effect_pct": 3.7
+        "effect_pct": -8.7
        },
        {
-        "feature": "Mean wind speed",
+        "feature": "Wind from west/east",
+        "effect_pct": -8.0
+       },
+       {
+        "feature": "Rain yesterday",
+        "effect_pct": -6.7
+       },
+       {
+        "feature": "Time of year",
         "effect_pct": -3.4
+       },
+       {
+        "feature": "Minimum temperature",
+        "effect_pct": 3.4
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 13.2,
-      "low": 8.7,
-      "high": 17.5
+      "date": "2026-12-13",
+      "value": 18.0,
+      "low": 12.0,
+      "high": 23.7
      }
     ]
    },
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 7.4
-     },
      {
       "date": "2026-10-27",
       "value": null
@@ -12424,61 +12650,61 @@
      {
       "date": "2026-12-09",
       "value": 9.6
+     },
+     {
+      "date": "2026-12-10",
+      "value": 14.8
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 16.3,
-      "low": 10.9,
-      "high": 21.9
+      "date": "2026-12-11",
+      "value": 13.0,
+      "low": 8.7,
+      "high": 17.5
      },
      {
-      "date": "2026-12-11",
-      "value": 13.6,
-      "low": 9.0,
-      "high": 18.2,
+      "date": "2026-12-12",
+      "value": 11.1,
+      "low": 7.3,
+      "high": 15.0,
       "drivers": [
        {
-        "feature": "Yesterday's level",
-        "effect_pct": 16.1
-       },
-       {
-        "feature": "Last week's average",
-        "effect_pct": 9.6
-       },
-       {
-        "feature": "Rain",
-        "effect_pct": -5.8
-       },
-       {
-        "feature": "Rain yesterday",
-        "effect_pct": -5.4
-       },
-       {
-        "feature": "Heating demand (3 days)",
-        "effect_pct": 4.9
+        "feature": "Mixing-layer height",
+        "effect_pct": -14.3
        },
        {
         "feature": "Wind from west/east",
-        "effect_pct": -4.3
+        "effect_pct": -10.0
+       },
+       {
+        "feature": "Last week's average",
+        "effect_pct": 8.8
+       },
+       {
+        "feature": "Yesterday's level",
+        "effect_pct": 8.6
+       },
+       {
+        "feature": "Rain yesterday",
+        "effect_pct": -5.6
+       },
+       {
+        "feature": "Station",
+        "effect_pct": 4.7
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 10.4,
-      "low": 6.9,
-      "high": 14.1
+      "date": "2026-12-13",
+      "value": 14.7,
+      "low": 9.8,
+      "high": 19.7
      }
     ]
    },
    "NO2": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 12.3
-     },
      {
       "date": "2026-10-27",
       "value": 11.3
@@ -12654,52 +12880,56 @@
      {
       "date": "2026-12-09",
       "value": 17.4
+     },
+     {
+      "date": "2026-12-10",
+      "value": 22.7
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 20.1,
-      "low": 14.8,
-      "high": 24.7
+      "date": "2026-12-11",
+      "value": 18.3,
+      "low": 13.5,
+      "high": 22.5
      },
      {
-      "date": "2026-12-11",
-      "value": 17.7,
-      "low": 13.0,
-      "high": 21.7,
+      "date": "2026-12-12",
+      "value": 15.2,
+      "low": 11.1,
+      "high": 18.6,
       "drivers": [
        {
+        "feature": "Day of week",
+        "effect_pct": -9.1
+       },
+       {
         "feature": "Yesterday's level",
-        "effect_pct": 11.5
+        "effect_pct": 8.1
+       },
+       {
+        "feature": "Mixing-layer height",
+        "effect_pct": -6.0
+       },
+       {
+        "feature": "Wind yesterday",
+        "effect_pct": 5.9
        },
        {
         "feature": "Mean wind speed",
-        "effect_pct": -8.5
-       },
-       {
-        "feature": "Station",
-        "effect_pct": -4.5
+        "effect_pct": -5.2
        },
        {
         "feature": "Night-time mixing-layer height",
-        "effect_pct": -4.0
-       },
-       {
-        "feature": "Day of week",
-        "effect_pct": 3.9
-       },
-       {
-        "feature": "Wind from south/north",
-        "effect_pct": 3.5
+        "effect_pct": -5.2
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 15.3,
-      "low": 11.2,
-      "high": 18.7
+      "date": "2026-12-13",
+      "value": 16.1,
+      "low": 11.8,
+      "high": 19.8
      }
     ]
    }
@@ -12707,10 +12937,6 @@
   "HU0056A": {
    "PM2.5": {
     "recent": [
-     {
-      "date": "2026-10-26",
-      "value": 4.8
-     },
      {
       "date": "2026-10-27",
       "value": 8.4
@@ -12886,52 +13112,56 @@
      {
       "date": "2026-12-09",
       "value": 13.5
+     },
+     {
+      "date": "2026-12-10",
+      "value": 9.3
      }
     ],
     "forecast": [
      {
-      "date": "2026-12-10",
-      "value": 9.9,
-      "low": 6.5,
-      "high": 13.5
+      "date": "2026-12-11",
+      "value": 6.8,
+      "low": 4.4,
+      "high": 9.3
      },
      {
-      "date": "2026-12-11",
-      "value": 7.2,
-      "low": 4.6,
-      "high": 9.8,
+      "date": "2026-12-12",
+      "value": 5.2,
+      "low": 3.3,
+      "high": 7.2,
       "drivers": [
        {
-        "feature": "Wind from west/east",
-        "effect_pct": -17.4
+        "feature": "Mixing-layer height",
+        "effect_pct": -22.5
        },
        {
-        "feature": "Mixing-layer height",
-        "effect_pct": -13.6
+        "feature": "Yesterday's level",
+        "effect_pct": -18.6
+       },
+       {
+        "feature": "Wind from west/east",
+        "effect_pct": -17.5
        },
        {
         "feature": "Last week's average",
-        "effect_pct": 7.9
-       },
-       {
-        "feature": "Air pressure",
-        "effect_pct": -6.0
+        "effect_pct": 5.1
        },
        {
         "feature": "Rain yesterday",
-        "effect_pct": -4.5
+        "effect_pct": -4.4
        },
        {
-        "feature": "Heating demand (3 days)",
-        "effect_pct": 4.3
+        "feature": "Time of year",
+        "effect_pct": -4.2
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "value": 5.9,
-      "low": 3.7,
-      "high": 8.1
+      "date": "2026-12-13",
+      "value": 7.0,
+      "low": 4.5,
+      "high": 9.6
      }
     ]
    }
