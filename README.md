@@ -7,11 +7,18 @@ Homework #4 for **AI in Practice** (BME MSc, 2026): *Air quality in Hungarian ci
 The project has two parts:
 
 1. **A live dashboard** of PM10, PM2.5 and NO₂ at Hungary's official monitoring stations, with a
-   next-day forecaster (LightGBM) whose forecasts are explained with SHAP. It updates twice a
-   day through GitHub Actions.
+   next-day forecaster (LightGBM) whose forecasts are explained with SHAP. It was updated twice a
+   day through GitHub Actions from 28 November to 16 December 2026 (see *Status* below).
 2. **A research question.** In summer 2022 Hungary limited its subsidised gas price to average
    consumption, loosened logging rules and encouraged heating with wood. *Did winter 2022/23 air
    get worse once the weather is taken into account?* And what does Hungary's PM2.5 cost in health?
+
+## Status
+
+The course is finished, so the automatic updates were switched off on 16 December 2026. The
+dashboard stays online and shows the forecast from that day. To refresh it, run the *Daily
+forecast* workflow by hand from the Actions tab. Early in a new year this may fail until the
+EEA's up-to-date dataset has a few days of data.
 
 ## Results
 
@@ -49,7 +56,7 @@ Open-Meteo ERA5 ───► 03_weather.py ──────────► wea
                                                                 ├─► 05_crisis.py    ─► crisis.json
                                                                 ├─► 06_export.py    ─► annual.json
 Eurostat + GISCO ──► 07_health.py ───────────────────────────────┴─► health.json
-Twice daily (GitHub Actions): live_forecast.py ─► live.json ─► docs/ (GitHub Pages)
+GitHub Actions (by hand): live_forecast.py ─► live.json ─► docs/ (GitHub Pages)
 ```
 
 ### Forecaster (`scripts/04_forecast.py`)
